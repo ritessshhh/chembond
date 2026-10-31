@@ -1,0 +1,50 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 0 tubes · 96 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.4 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 0
+forced: 0
+swaps: 4
+  model: cartridge.foot / frame.base.y24.-42 swap at sweep 26.591 while overlapping 0.72 px²
+  model: rack.post.-42.-24 / rack.bar.-42.26 swap at sweep 218.647 while overlapping 1.21 px²
+  model: rack.post.42.10 / rack.bar.42.44 swap at sweep 218.647 while overlapping 1.21 px²
+  model: frame.cross.x-42 / pump.foot swap at sweep 265.045 while overlapping 1.68 px²
+layers: 0
+rigid: 0
+swept: 0
+posed: 0
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: 0
+depth: 0
+continuity: 0
+worst tone step 0.25 · worst birth 1.23 px² · worst dot α step 0.010 · worst faded α step 0.031 · merges 0 · outline motion over bound 0.000 px · halving 0 of 400
+order changes: 189 states with swaps · 3578 order states · 720 posed states · 2109 planes (tightest margin 0.000) · depth oracle 46 states, 20039 overlapping pairs
+  sweep at 308.100: 1515 pairs reorder (frame.base.y-24.-63.8 / frame.base.y-24.-42; frame.base.y-24.-63.8 / frame.base.y-24.0; frame.base.y-24.-63.8 / frame.base.y-24.42; frame.base.y-24.-63.8 / frame.cross.x62)
+  sweep at 128.100: 1229 pairs reorder (valve.inlet.stem / dosing.stand; valve.inlet.lever / dosing.stand; frame.base.y24.42 / frame.cross.x-62; frame.base.y24.42 / frame.cross.x-42)
+  sweep at 218.100: 804 pairs reorder (valve.concentrate.wheel / pump.foot; valve.concentrate.wheel / pump.barrel; valve.concentrate.wheel / cartridge.foot; valve.concentrate.wheel / cartridge.housing)
+  sweep at 38.100: 770 pairs reorder (spin.platter / vessel.back.low.cap.f; spin.platter / vessel.back.low.port.f; spin.platter / vessel.back.high.cap.f; spin.platter / vessel.back.high.port.f)
+  sweep at 29.700: 445 pairs reorder (vessel.back.low.cap.c / flowmeter.body; vessel.back.low.cap.c / flowmeter.neck; vessel.back.low.cap.c / flowmeter.head; vessel.back.low.port.c / flowmeter.body)
+  sweep at 222.300: 436 pairs reorder (rack.bar.-42.44 / rack.post.42.10; rack.bar.-42.44 / rack.nameplate; rack.bar.-42.44 / pump.foot; rack.bar.-42.44 / pump.barrel)
+  sweep at 224.700: 270 pairs reorder (inlet.elbow / dosing.tank; inlet.b / dosing.tank; valve.inlet.body / dosing.tank; inlet.c / dosing.tank)
+  sweep at 327.600: 240 pairs reorder (vessel.front.low.port.c / manifold.c.-15; vessel.front.low.port.c / manifold.c.bridge; vessel.front.low.port.c / gauge.c.stub; vessel.front.low.port.c / gauge.c.case)
+  sweep at 33.900: 205 pairs reorder (rack.post.-42.10 / vessel.front.high.body; vessel.front.low.cap.c / vessel.front.high.body; vessel.front.low.port.c / vessel.front.high.body; vessel.back.high.cap.c / vessel.front.high.body)
+  sweep at 218.700: 199 pairs reorder (rack.post.-42.-24 / rack.bar.-42.26; rack.post.-42.-24 / rack.post.42.10; rack.post.-42.-24 / rack.bar.42.44; rack.post.-42.-24 / rack.nameplate)
+turn audit · 1054.15 s
+turn audit failed: 4 problems
+ro: 91 parts · data 78 KB · model: 2109 planar, 0 framed, 0 dynamic · build 0.4 s

@@ -1,0 +1,186 @@
+/* Equipment models in the "From our sites" pinned section.
+   The card replaces the template's photo vista; the kit's light tokens are warmed
+   to sit on the site's paper (#f8f5f0). */
+
+.cb-equip.iso[data-theme="light"] {
+  --anatomy-page: #f8f5f0;
+  --anatomy-card: #fcfaf6;
+  --anatomy-paper: #fcfaf6;
+  --anatomy-face: #ffffff;
+  --anatomy-top: #ffffff;
+  --anatomy-shade-0: #dcd7cf;
+  --anatomy-shade-1: #e6e1da;
+  --anatomy-shade-2: #eee9e3;
+  --anatomy-shade-3: #f5f2ed;
+  --anatomy-lit-top: #ffffff;
+  --anatomy-lit-shade: #efebe5;
+  --anatomy-hi: #1f1c1a;
+  --anatomy-mid: #8b857e;
+  --anatomy-lo: #b7b0a8;
+  --anatomy-faint: #d8d2ca;
+  --anatomy-halo: #8a7f72;
+  --anatomy-text: #5c5f5b;
+  --anatomy-muted: #8f8a84;
+}
+
+.cb-equip {
+  position: relative;
+  height: 620px;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: var(--anatomy-card);
+  box-shadow:
+    0 0 0 1px rgba(17, 18, 17, 0.08),
+    0 40px 90px -50px rgba(16, 13, 11, 0.45);
+  font-family: var(--cnl-sans);
+  isolation: isolate;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.cb-equip[data-dragging] { cursor: grabbing; }
+.cb-equip:focus-visible { outline: 2px solid var(--cnl-accent); outline-offset: 4px; }
+.cnl-equipment-brand { display: grid; place-items: center; flex: none; color: var(--cnl-accent); }
+.cnl-mobile-model-caption { display: none; }
+/* dotted drafting grid behind the models, fading toward the card edges */
+.cb-equip::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: radial-gradient(circle, rgba(31, 28, 26, 0.2) 1px, transparent 1.3px);
+  background-size: 18px 18px;
+  background-position: 9px 9px;
+  -webkit-mask-image: radial-gradient(120% 95% at 50% 55%, #000 45%, transparent 100%);
+  mask-image: radial-gradient(120% 95% at 50% 55%, #000 45%, transparent 100%);
+  pointer-events: none;
+}
+.cb-equip::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: radial-gradient(120% 90% at 50% 100%, rgba(217, 72, 15, 0.06), transparent 60%);
+  pointer-events: none;
+}
+
+.cb-equip-corner {
+  position: absolute;
+  z-index: 3;
+  font: 500 10.5px/1 var(--cnl-mono);
+  letter-spacing: 0.06em;
+  color: var(--anatomy-muted);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.cb-equip-corner[data-corner="fig"] {
+  top: 20px;
+  left: 22px;
+  color: var(--anatomy-text);
+}
+.cb-equip-corner[data-corner="title"] {
+  top: 20px;
+  right: 22px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.cb-equip-corner[data-corner="hint"] {
+  bottom: 20px;
+  left: 22px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.cb-equip-corner[data-corner="readout"] {
+  bottom: 20px;
+  right: 22px;
+  color: var(--anatomy-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.cb-models {
+  position: absolute;
+  inset: 44px 18px 40px;
+  z-index: 1;
+}
+/* each model fits a 640 × 520 box (the viewBox) centred in the card */
+.cb-model {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  container-type: size;
+}
+.cb-fit {
+  position: relative;
+  width: min(100cqw, calc(100cqh * 640 / 520));
+  aspect-ratio: 640 / 520;
+}
+.cb-ground,
+.cb-body {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  visibility: hidden;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.cb-ground {
+  overflow: visible;
+}
+.cb-body {
+  transform-origin: 50% 62%;
+}
+.cb-body .iso-stage {
+  width: 100%;
+  height: 100%;
+}
+.cb-body .iso-stage > .iso-svg,
+.cb-body .iso-stage > canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* the step bars are driven every frame from the stage's smoothed progress */
+.cnl-canvas .cnl-step-bar i {
+  transition: none;
+}
+
+.cb-equip-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  font: 500 10.5px/1 var(--cnl-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--anatomy-muted);
+}
+
+/* Pin a whole viewport, with equal space above and below the content. */
+@media (min-width: 1024px) and (min-height: 640px) {
+  .cnl-canvas-pin {
+    width: 100%;
+    min-height: 100svh;
+    padding-block: 84px;
+  }
+  .cb-equip {
+    height: min(620px, calc(100svh - 168px));
+  }
+}
+
+@media (max-width: 1023px) {
+  .cb-equip {
+    height: 560px;
+  }
+}
+@media (max-width: 640px) {
+  .cb-equip {
+    height: 470px;
+  }
+  .cb-models {
+    inset: 40px 6px 36px;
+  }
+}

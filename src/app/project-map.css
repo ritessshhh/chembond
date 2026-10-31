@@ -1,0 +1,195 @@
+.cnl-project-map { display: grid; gap: 24px; }
+.cnl-work { padding-block: 48px 32px; }
+.cnl-project-copy { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; }
+.cnl-project-copy .cnl-h2 { font-size: clamp(32px, 3.5vw, 40px); margin-top: 16px; }
+.cnl-project-copy .cnl-sec-text { max-width: 64ch; margin-top: 14px; font-size: 14px; line-height: 1.65; }
+.cnl-map-totals { display: flex; flex-direction: column; align-items: flex-end; flex: none; gap: 6px; padding-bottom: 3px; font-size: 11px; color: var(--cnl-mute); }
+.cnl-map-totals b { margin-right: 5px; font: 400 15px/1.5 var(--cnl-mono); color: var(--cnl-ink); }
+.cnl-map-panel { position: relative; min-width: 0; border-block: 1px solid var(--cnl-line); }
+.cnl-map-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; }
+.cnl-map-switch { display: flex; padding: 3px; border: 1px solid var(--cnl-line); border-radius: 8px; background: color-mix(in oklab, var(--cnl-soft) 45%, transparent); }
+.cnl-map-switch button { padding: 8px 16px; min-height: 40px; border-radius: 5px; color: var(--cnl-mute); font-size: 11px; transition: background 180ms, color 180ms, box-shadow 180ms; }
+.cnl-map-switch button[aria-pressed="true"] { background: var(--cnl-card); color: var(--cnl-ink); box-shadow: 0 1px 4px #0000000c; }
+.cnl-map-north { color: var(--cnl-faint); font: 400 11px/1 var(--cnl-mono); letter-spacing: 0.15em; }
+.cnl-map-content { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr); gap: 24px; align-items: center; padding-block: 16px; }
+.cnl-location-map { position: relative; aspect-ratio: 1; width: min(100%, clamp(300px, calc(100svh - 370px), 400px)); margin-inline: auto; isolation: isolate; }
+.cnl-location-card { min-width: 0; padding: 8px 28px 8px 0; border-right: 1px solid var(--cnl-line); }
+.cnl-location-heading { min-width: 0; }
+.cnl-location-picker { position: relative; display: flex; align-items: center; max-width: 100%; }
+.cnl-location-picker select { appearance: none; width: 100%; min-width: 0; min-height: 44px; padding: 0 26px 0 0; cursor: pointer; background: transparent; color: var(--cnl-ink); font: 400 28px/1.2 var(--cnl-serif); letter-spacing: -0.02em; }
+.cnl-location-picker select:focus-visible { outline: 2px solid var(--cnl-accent); outline-offset: 2px; border-radius: 4px; }
+.cnl-location-picker > svg { position: absolute; right: 0; pointer-events: none; color: var(--cnl-faint); }
+.cnl-location-heading > p { color: var(--cnl-mute); font-size: 11px; line-height: 1.6; }
+.cnl-location-detail ul { display: grid; gap: 10px; margin-top: 20px; }
+.cnl-location-detail li { display: flex; flex-direction: column; gap: 2px; padding-left: 12px; border-left: 1px solid color-mix(in oklab, var(--cnl-accent) 30%, transparent); }
+.cnl-location-detail li b { font-weight: 450; font-size: 12px; line-height: 1.5; }
+.cnl-location-detail li span { font-size: 10px; color: var(--cnl-faint); }
+.cnl-map-explore { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; min-height: 44px; color: var(--cnl-accent); font-size: 12px; }
+.cnl-map-explore:hover { text-decoration: underline; text-underline-offset: 4px; }
+.cnl-location-nav { display: flex; align-items: center; gap: 12px; margin-top: 14px; color: var(--cnl-faint); font: 400 10px/1 var(--cnl-mono); }
+.cnl-location-nav > span { white-space: nowrap; }
+.cnl-location-nav button { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border: 1px solid var(--cnl-line); border-radius: 50%; color: var(--cnl-ink); transition: background 160ms, border-color 160ms; }
+.cnl-location-nav button:hover { background: var(--cnl-card); border-color: var(--cnl-accent); }
+.cnl-map-caption, .cnl-map-caption > span { display: flex; align-items: center; }
+.cnl-map-caption { justify-content: space-between; }
+
+.cnl-map-geography {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.cnl-map-grid-line {
+  stroke: var(--cnl-line);
+  stroke-width: 0.5;
+  opacity: 0.35;
+}
+
+.cnl-map-land {
+  fill: color-mix(in oklab, var(--cnl-soft) 38%, var(--cnl-bg));
+  stroke: color-mix(in oklab, var(--cnl-faint) 22%, transparent);
+  stroke-width: 0.7;
+}
+
+.cnl-map-surroundings {
+  opacity: 0.2;
+}
+
+.cnl-map-geographic-labels {
+  fill: var(--cnl-faint);
+  font-family: var(--cnl-mono);
+  font-size: 8px;
+  text-anchor: middle;
+  letter-spacing: 0.2em;
+  opacity: 0.65;
+}
+
+.cnl-map-country {
+  font-size: 11px;
+  letter-spacing: 0.4em;
+}
+
+.cnl-map-point {
+  color: var(--cnl-accent);
+}
+
+.cnl-map-leader {
+  stroke: currentColor;
+  stroke-width: 0.8;
+  opacity: 0.3;
+}
+
+.cnl-map-pin-outer {
+  fill: var(--cnl-bg);
+  stroke: currentColor;
+  stroke-width: 0.8;
+}
+
+.cnl-map-pin {
+  fill: currentColor;
+}
+
+.cnl-map-point.is-active .cnl-map-leader {
+  opacity: 0.85;
+}
+
+.cnl-map-label {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+
+.cnl-map-label > span {
+  padding: 5px 8px;
+  border: 1px solid var(--cnl-line);
+  border-radius: 4px;
+  background: var(--cnl-bg);
+  color: var(--cnl-mute);
+  font-size: clamp(9px, 0.85vw, 11px);
+  line-height: 1.4;
+  transition: background 180ms, color 180ms, border-color 180ms;
+}
+
+.cnl-map-label:hover > span {
+  border-color: var(--cnl-accent);
+  color: var(--cnl-accent);
+}
+
+.cnl-map-label[aria-pressed="true"] > span {
+  border-color: var(--cnl-accent);
+  background: var(--cnl-accent);
+  color: white;
+}
+
+.cnl-map-caption {
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--cnl-line);
+  color: var(--cnl-faint);
+  font-size: 9px;
+}
+
+.cnl-map-caption > span {
+  gap: 7px;
+}
+
+.cnl-map-caption a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cnl-map-caption i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cnl-accent);
+}
+
+
+@media (max-width: 900px) {
+  .cnl-project-copy { display: block; }
+  .cnl-map-totals { flex-direction: row; align-items: center; gap: 24px; margin-top: 16px; }
+  .cnl-map-content { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 16px; }
+  .cnl-location-card { padding-right: 20px; }
+}
+@media (max-width: 760px) {
+  .cnl-project-map { gap: 20px; }
+  .cnl-project-copy .cnl-h2 { font-size: clamp(26px, 7.7vw, 30px); margin-top: 12px; }
+  .cnl-project-copy .cnl-h2 > span { display: block; }
+  .cnl-project-copy .cnl-sec-text { font-size: 13px; line-height: 1.6; margin-top: 12px; }
+  .cnl-map-totals { font-size: 10px; gap: 20px; }
+  .cnl-map-toolbar { padding-top: 10px; }
+  .cnl-map-switch button { padding-inline: 13px; }
+  .cnl-map-content { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; min-height: 260px; padding-block: 16px; }
+  .cnl-location-map { width: 100%; }
+  .cnl-location-card { padding: 0 12px 0 0; }
+  .cnl-location-picker select { font-size: clamp(17px, 4.8vw, 23px); padding-right: 18px; }
+  .cnl-location-picker > svg { width: 12px; }
+  .cnl-location-heading > p { font-size: 9px; }
+  .cnl-location-detail ul { gap: 8px; margin-top: 14px; }
+  .cnl-location-detail { max-height: 190px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--cnl-line) transparent; }
+  .cnl-location-detail li { padding-left: 8px; gap: 1px; }
+  .cnl-location-detail li b { font-size: 11px; line-height: 1.45; }
+  .cnl-location-detail li span { font-size: 9px; line-height: 1.4; }
+  .cnl-map-explore { font-size: 10px; gap: 4px; }
+  .cnl-map-explore svg { width: 12px; flex: none; }
+  .cnl-location-nav { gap: 4px; justify-content: space-between; margin-top: 12px; font-size: 9px; }
+  .cnl-map-caption { font-size: 8px; padding-block: 10px; flex-wrap: wrap; gap: 4px 12px; }
+  /* The native place picker keeps every city reachable on a narrow screen.
+     Show only the selected map label to avoid overlapping touch targets. */
+  .cnl-map-label { display: none; }
+  .cnl-map-label[aria-pressed="true"] { display: flex; pointer-events: none; }
+  .cnl-map-label > span { font-size: 9px; padding: 4px 5px; }
+  .cnl-map-point:not(.is-active) .cnl-map-leader { opacity: 0; }
+}
+@media (max-width: 760px) and (max-height: 740px) {
+  .cnl-location-detail { max-height: 140px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cnl-project-map *, .cnl-project-map *::before { transition: none !important; }
+}

@@ -1,26 +1,95 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Template styles (recreated Cairn/Ember landing), adapted for ChemBond. */
+@import "./chembond.css";
+@import "./chembond-extra.css";
+@import "./project-map.css";
+@import "./services-swap.css";
+@import "../components/chembond/anatomy/iso.css";
+@import "../components/chembond/anatomy/turn.css";
+@import "../components/chembond/anatomy/equipment.css";
+@import "./mobile.css";
 
+@custom-variant dark (&:is(.dark *));
+
+/*
+  shadcn/ui tokens, tuned to the Ember palette so any 21st.dev or shadcn
+  component dropped in later matches the page. No global base rules here:
+  the template's own reset owns element defaults.
+*/
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--cnl-sans-stack);
+  --font-serif: var(--cnl-serif-stack);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --cnl-serif-stack: "Instrument Serif", "Newsreader", "Iowan Old Style", "Palatino Linotype",
+    Palatino, "Book Antiqua", Georgia, serif;
+  --cnl-sans-stack: "Inter", "Inter Variable", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --background: #f8f5f0;
+  --foreground: #111211;
+  --card: #ffffff;
+  --card-foreground: #111211;
+  --popover: #ffffff;
+  --popover-foreground: #111211;
+  --primary: #d9480f;
+  --primary-foreground: #ffffff;
+  --secondary: #ebebe8;
+  --secondary-foreground: #111211;
+  --muted: #ebebe8;
+  --muted-foreground: #5c5f5b;
+  --accent: #ebebe8;
+  --accent-foreground: #111211;
+  --destructive: #c2410c;
+  --border: rgba(17, 18, 17, 0.1);
+  --input: rgba(17, 18, 17, 0.14);
+  --ring: #d9480f;
+  --radius: 0.875rem;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.dark {
+  --background: #100d0b;
+  --foreground: #efeeea;
+  --card: #1a1715;
+  --card-foreground: #efeeea;
+  --popover: #1a1715;
+  --popover-foreground: #efeeea;
+  --primary: #d9480f;
+  --primary-foreground: #ffffff;
+  --secondary: #26221f;
+  --secondary-foreground: #efeeea;
+  --muted: #26221f;
+  --muted-foreground: #a8a39d;
+  --accent: #26221f;
+  --accent-foreground: #efeeea;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #d9480f;
 }

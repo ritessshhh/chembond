@@ -1,0 +1,175 @@
+/* Touch layouts: readable content, compact sections and room for the controls. */
+@media (max-width: 1023px) {
+  .cnl-links, .cnl-nav-end > .cnl-signin { display: none; }
+  .cnl-burger { display: inline-flex; width: 44px; height: 44px; flex: none; }
+  .cnl-nav { height: 68px; padding-inline: 20px; gap: 12px; background: var(--cnl-bg); }
+  .cnl-nav.is-hidden { transform: none; }
+  .cnl-nav-end { margin-left: auto; gap: 8px; }
+  .cnl-nav-end > .cnl-pill { min-height: 44px; }
+  .cnl-brand { min-width: 0; }
+  .cnl-canvas-pin { gap: 20px; }
+  .cnl-canvas-copy { display: contents; }
+  .cnl-canvas-name { grid-row: 1; }
+  .cnl-canvas-text { grid-row: 2; max-width: 54ch; margin-top: -8px; }
+  .cnl-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 0; }
+  .cnl-steps li, .cnl-steps li:last-child { border: 1px solid var(--cnl-line); border-radius: 9px; }
+  .cnl-steps li.is-on { border-color: var(--cnl-accent); background: color-mix(in oklab, var(--cnl-accent) 5%, transparent); }
+  .cnl-step-bar, .cnl-step-body { display: none; }
+  .cnl-step-btn { align-items: center; padding: 13px 12px; font-size: 13px; height: 100%; gap: 8px; }
+  .cnl-step-num { font-size: 10px; }
+  .cb-equip { height: 430px; }
+  .cnl-mobile-model-caption { display: block; margin-top: -4px; color: var(--cnl-mute); font-size: 13px; line-height: 1.7; max-width: 65ch; }
+}
+
+@media (max-width: 760px) {
+  .cnl-root [data-sec] { scroll-margin-top: 84px; }
+  .cnl-root [data-sec="projects"] { scroll-margin-top: 68px; }
+  .cnl-nav { padding-inline: 16px; }
+  .cnl-h2 { font-size: clamp(30px, 8.6vw, 36px); margin-top: 16px; line-height: 1.12; }
+  .cnl-h2 > span { display: inline; }
+  .cnl-h2 > span::after { content: " "; }
+  .cnl-sec-text { font-size: 14px; line-height: 1.7; margin-top: 16px; }
+  .cnl-hero { padding-top: 24px; }
+  .cnl-hero-copy { padding-inline: 20px; }
+  .cnl-title { font-size: clamp(38px, 11.5vw, 60px); }
+  .cnl-sub { font-size: 14px; line-height: 1.75; margin-top: 20px; max-width: 44ch; }
+  .cnl-badge { font-size: 9px; letter-spacing: 0.035em; gap: 8px; max-width: 100%; }
+  .cnl-badge-dot { flex: none; }
+  .cnl-hero-cta .cnl-pill { min-height: 44px; padding-inline: 24px; }
+  .cnl-hero-stage { margin-top: 36px; }
+  .cnl-vista.cnl-hero-vista { height: 510px !important; clip-path: inset(0 12px round 16px); }
+  .cnl-chat { padding: 60px 28px 94px; gap: 14px; }
+  .cnl-b { font-size: 12.5px; line-height: 1.65; }
+  .cnl-b-alert { max-width: 93%; }
+  .cnl-b-agent { max-width: 95%; }
+  .cnl-b-in { padding: 14px; gap: 10px; }
+  .cnl-b-alert { padding: 12px 14px; }
+  .cnl-voice { height: auto; min-height: 40px; padding-block: 10px; max-width: 100%; white-space: normal; font-size: 12px; }
+  .cnl-powered { font-size: 10px; }
+  .cnl-powered b { font-size: 11px; }
+  .cnl-scenes { width: calc(100% - 48px); bottom: 20px; border-radius: 12px; gap: 0; padding: 4px; }
+  .cnl-scene { flex: 1; min-width: 0; height: 44px; font-size: 10px; padding-inline: 4px; border-radius: 8px; }
+  .cnl-live { top: 16px; right: 28px; font-size: 10px; }
+  .cnl-logos { padding-block: 40px 8px; }
+  .cnl-logos-label { font-size: 11px; line-height: 1.65; margin-bottom: 20px; }
+  .cnl-logo { height: 44px; padding-inline: 22px; }
+  .cnl-way { padding: 64px 20px 28px; }
+  .cnl-canvas-pin { padding: 16px 20px; gap: 16px; }
+  .cnl-canvas-name { gap: 12px; }
+  .cnl-canvas-name h3 { font-size: 26px; }
+  .cnl-canvas-text { font-size: 13px; line-height: 1.7; }
+  .cnl-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cnl-step-btn { min-height: 48px; font-size: 12px; text-align: left; }
+  .cb-equip { height: clamp(300px, 86vw, 390px); }
+  .cb-models { inset: 34px 4px 34px; }
+  .cb-equip-corner { font-size: 9px; }
+  .cb-equip-corner[data-corner="fig"], .cb-equip-corner[data-corner="hint"] { left: 14px; }
+  .cb-equip-corner[data-corner="title"], .cb-equip-corner[data-corner="readout"] { right: 14px; }
+  .cnl-mobile-model-caption { font-size: 12px; min-height: 5.1em; }
+  .cnl-call { padding: 64px 16px 16px; }
+  .cnl-call-in { gap: 16px; padding: 24px 12px; }
+  .cnl-player { padding: 16px; }
+  .cnl-play, .cnl-icon-btn { min-width: 44px; min-height: 44px; }
+  .cnl-player-head { gap: 8px; flex-wrap: wrap; }
+  .cnl-player-who { min-width: 0; }
+  .cnl-player-who span { max-width: 21ch; }
+  .cnl-clock { margin-left: auto; }
+  .cnl-player-head .cnl-icon-btn { margin-left: 0; }
+  .cnl-tx { height: 200px; }
+  .cnl-tx-line p { font-size: 13px; }
+  .cnl-tx-line.is-next { opacity: 0.8; }
+  .cnl-tx-line p span { color: rgba(255, 255, 255, 0.58); }
+  .cnl-mem { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 16px; padding: 16px; }
+  .cnl-mem > h4:first-child { grid-area: 1 / 1; }
+  .cnl-mem-list { grid-area: 2 / 1 / 4 / 2; margin-block: 10px 0; }
+  .cnl-mem-list li { font-size: 10px; gap: 5px; padding-block: 5px; }
+  .cnl-mem > h4:nth-of-type(2) { grid-area: 1 / 2; font-size: 8px; line-height: 1.5; }
+  .cnl-mood { grid-area: 2 / 2; flex-wrap: wrap; align-content: start; gap: 4px; }
+  .cnl-mood b, .cnl-mood span { font-size: 10px; }
+  .cnl-spark { grid-area: 3 / 2; width: 100%; height: 46px; }
+  .cnl-svc { padding: 64px 16px 8px; }
+  .cnl-services-copy .cnl-h2 { font-size: clamp(30px, 8.6vw, 36px); }
+  .cnl-services-copy { padding-inline: 4px; }
+  .cnl-services-controls { margin-top: 20px; padding-top: 16px; gap: 12px; }
+  .cnl-service-buttons { gap: 4px; }
+  .cnl-services-hint { margin-top: 10px; }
+  .cnl-service-deck { width: calc(100% + 32px); margin-inline: -16px; height: 630px; }
+  .cnl-stats {
+    margin: 24px 16px 0;
+    padding: 32px 20px 24px;
+    border: 1px solid var(--cnl-line);
+    border-radius: 16px;
+    background: color-mix(in oklab, var(--cnl-soft) 45%, var(--cnl-bg));
+  }
+  .cnl-stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 28px; }
+  .cnl-stat, .cnl-stat + .cnl-stat { padding: 20px 12px 18px 0; border-left: 0; border-top: 0; }
+  .cnl-stat:nth-child(even) { padding-left: 20px; border-left: 1px solid var(--cnl-line); }
+  .cnl-stat:nth-child(n + 3) { border-top: 1px solid var(--cnl-line); }
+  .cnl-stat b { font-size: 44px; }
+  .cnl-stat span { font-size: 12px; }
+  .cnl-stat small { font-size: 9px; }
+  .cnl-quotes { margin-top: 16px; padding: 48px 20px 44px; gap: 24px; }
+  .cnl-work { margin-inline: 20px; padding: 40px 0 24px; border-top: 1px solid var(--cnl-line); }
+  .cnl-quote.is-plain { min-height: 0; font-size: 27px; line-height: 1.25; margin-top: 18px; }
+  .cnl-cite { font-size: 11px; margin-top: 18px; }
+  .cnl-people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cnl-person { gap: 8px; padding: 14px 8px 14px 0; min-height: 76px; text-align: left; opacity: 0.75; }
+  .cnl-person[aria-current="true"] { opacity: 1; }
+  .cnl-person:nth-child(even) { padding-left: 10px; border-left: 1px solid var(--cnl-line); }
+  .cnl-person .cnl-avatar { width: 28px; height: 28px; flex: none; }
+  .cnl-person b { font-size: 12px; line-height: 1.4; }
+  .cnl-person span { font-size: 10px; }
+  .cnl-about { padding: 64px 20px 40px; gap: 24px; }
+  .cnl-about-body > p { font-size: 14px; line-height: 1.8; }
+  .cnl-pillars { margin-top: 28px; }
+  .cnl-pillars li, .cnl-pillars li + li { padding: 16px 0; }
+  .cnl-pillars b { font-size: 21px; }
+  .cnl-pillars span { font-size: 12px; margin-top: 5px; }
+  .cnl-about-contact { margin-top: 18px; padding-top: 16px; gap: 12px; }
+  .cnl-contact-identity h3 { font-size: 21px; }
+  .cnl-contact-email { padding-inline: 12px; }
+  .cnl-cta { padding: 24px 12px 0; }
+  .cnl-cta-vista { height: auto; min-height: 560px; }
+  .cnl-cta-in { position: relative; padding: 64px 24px; }
+  .cnl-cta-in .cnl-h2 { font-size: clamp(32px, 9vw, 42px); }
+  .cnl-form input, .cnl-field input, .cnl-field textarea { font-size: 16px; }
+  .cnl-form input { min-height: 44px; }
+  .cnl-assure { flex-direction: column; align-items: center; gap: 12px; font-size: 9px; line-height: 1.4; }
+  .cnl-foot { padding: 56px 20px 0; }
+  .cnl-foot-top { gap: 28px 20px; }
+  .cnl-foot-brand p { max-width: 42ch; font-size: 12px; }
+  .cnl-foot-col:last-child { grid-column: 1 / -1; }
+  .cnl-foot-col a { display: inline-flex; align-items: center; min-height: 36px; }
+  .cnl-foot-col li + li { margin-top: 0; }
+  .cnl-foot-word { margin-top: 36px; container-type: inline-size; }
+  .cnl-foot-word span { font-size: 20cqw; white-space: nowrap; }
+  .cnl-foot-bottom { gap: 12px; font-size: 10px; padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+  .cnl-dialog { padding: 12px; }
+  .cnl-dialog-foot { flex-direction: column; align-items: stretch; }
+  .cnl-dialog-foot .cnl-pill { min-height: 48px; }
+}
+
+@media (max-width: 360px) {
+  .cnl-nav-end > .cnl-pill { display: none; }
+  .cnl-vista.cnl-hero-vista { height: 560px !important; }
+  .cnl-chat { padding-inline: 26px; }
+  .cnl-scene { font-size: 9px; }
+  .cnl-service-deck { height: 660px; }
+  .cnl-stat b { font-size: 38px; }
+}
+
+@media (max-height: 700px) {
+  .cnl-sheet { padding-block: 12px 16px; }
+  .cnl-sheet-label { margin-top: 12px; }
+  .cnl-sheet-links a { min-height: 46px; padding-block: 8px; font-size: 26px; }
+  .cnl-sheet-end { padding-top: 16px; gap: 8px; }
+  .cnl-sheet-end > p { margin-bottom: 0; font-size: 12px; line-height: 1.5; }
+}
+
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) {
+  .cnl-marquee { mask-image: none; -webkit-mask-image: none; }
+  .cnl-track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding-inline: 20px; }
+  .cnl-logo { padding-inline: 4px; height: 38px; }
+  .cnl-logo .cnl-wm { font-size: 14px; white-space: normal; }
+  .cnl-sheet-links a { animation: none; }
+}

@@ -1,0 +1,64 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 0 tubes · 32 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.1 s
+audit passed
+separation: 0
+unseparated: skipped
+cycles: skipped
+forced: skipped
+swaps: skipped
+layers: skipped
+rigid: skipped
+swept: skipped
+posed: skipped
+folds: skipped
+self: skipped
+crowding: skipped
+endon: skipped
+coverage: skipped
+depth: skipped
+continuity: 28
+  hdpe.main.a (spin) at 128.000: birth 25.329, area 40.569
+  hdpe.main.b (spin) at 128.000: birth 25.329, area 25.329
+  hdpe.main.c (spin) at 128.000: birth 25.329, area 25.329
+  ef.coupler (spin) at 128.000: birth 36.477, area 36.477
+  ef.tee (spin) at 128.000: birth 36.477, area 36.477
+  hdpe.backing (spin) at 128.000: birth 53.259, area 53.259
+  hdpe.stub (spin) at 128.000: birth 38.013, area 38.013
+  hdpe.main.a (spin) at 128.500: birth 25.329, area 41.082
+  hdpe.main.b (spin) at 128.500: birth 25.329, area 25.329
+  hdpe.main.c (spin) at 128.500: birth 25.329, area 25.329
+  ef.coupler (spin) at 128.500: birth 36.477, area 36.477
+  ef.tee (spin) at 128.500: birth 36.477, area 36.477
+  hdpe.backing (spin) at 128.500: birth 53.259, area 53.259
+  hdpe.stub (spin) at 128.500: birth 38.013, area 38.013
+  hdpe.main.a (spin) at 308.000: birth 25.329, area 40.569
+  hdpe.main.b (spin) at 308.000: birth 25.329, area 25.329
+  hdpe.main.c (spin) at 308.000: birth 25.329, area 25.329
+  ef.coupler (spin) at 308.000: birth 36.477, area 36.477
+  ef.tee (spin) at 308.000: birth 36.477, area 36.477
+  hdpe.backing (spin) at 308.000: birth 53.259, area 53.259
+  hdpe.stub (spin) at 308.000: birth 38.013, area 38.013
+  hdpe.main.a (spin) at 308.500: birth 25.329, area 41.082
+  hdpe.main.b (spin) at 308.500: birth 25.329, area 25.329
+  hdpe.main.c (spin) at 308.500: birth 25.329, area 25.329
+  ef.coupler (spin) at 308.500: birth 36.477, area 36.477
+  ef.tee (spin) at 308.500: birth 36.477, area 36.477
+  hdpe.backing (spin) at 308.500: birth 53.259, area 53.259
+  hdpe.stub (spin) at 308.500: birth 38.013, area 38.013
+worst tone step 2 · worst birth 53.26 px² · worst dot α step 0.050 · worst faded α step 0.094 · merges 0 · outline motion over bound 0.000 px · halving 0 of 40
+order changes: 0 states with swaps · 0 order states · 90 posed states · 246 planes (tightest margin 0.000) · depth oracle 6 states, 0 overlapping pairs
+turn audit · 27.22 s
+turn audit failed: 28 problems (14 lines skipped by only; quick run, undersampled: the full run is the proof)
+hdpe: 27 parts · data 30 KB · model: 246 planar, 0 framed, 0 dynamic · build 0.2 s

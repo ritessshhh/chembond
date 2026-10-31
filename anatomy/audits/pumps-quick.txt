@@ -1,0 +1,49 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 0 tubes · 111 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.2 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 0
+forced: 0
+swaps: 0
+layers: 0
+rigid: 0
+swept: 0
+posed: 0
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: 0
+depth: 0
+continuity: 3
+  pump1.strainer.leg (spin) at 233.500: birth 20.476, area 20.476
+  pump2.strainer.leg (spin) at 233.500: birth 20.476, area 20.476
+  pump3.strainer.leg (spin) at 233.500: birth 20.476, area 20.476
+worst tone step 2 · worst birth 20.48 px² · worst dot α step 0.050 · worst faded α step 0.094 · merges 0 · outline motion over bound 0.000 px · halving 0 of 40
+order changes: 70 states with swaps · 660 order states · 90 posed states · 2743 planes (tightest margin 0.000) · depth oracle 10 states, 4224 overlapping pairs
+  sweep at 129.000: 1258 pairs reorder (pump1.strainer.leg / pump1.gauge.stub; pump1.strainer.leg / pump1.gauge; pump1.strainer.leg / header.s.0; pump1.strainer.leg / header.d.flange.l)
+  sweep at 344.000: 945 pairs reorder (pump1.guard / pump2.plinth; pump1.guard / pump2.base; pump1.guard / pump2.feet; pump1.guard / pump2.motor)
+  sweep at 219.000: 933 pairs reorder (pump1.strainer.leg / pump1.suction.b; pump1.strainer.leg / header.s.tee1; pump1.strainer.leg / header.s.tee2; pump1.strainer.leg / header.s.tee3)
+  sweep at 176.000: 671 pairs reorder (pump3.nozzle / support.post.1; pump3.volute / support.post.1; pump3.guard / support.post.1; pump3.motor / support.post.1)
+  sweep at 345.000: 593 pairs reorder (header.s.1 / support.post.-1; header.s.1 / support.plate.1; header.s.1 / support.post.1; header.s.1 / support.pedestal.1)
+  sweep at 309.000: 576 pairs reorder (pump3.base / header.s.flange.r; pump3.volute.foot / header.s.flange.r; pump3.cowl / header.s.flange.r; pump3.feet / header.s.flange.r)
+  sweep at 38.000: 376 pairs reorder (pump1.strainer.plug / pump1.boss; pump1.strainer.leg / pump1.boss; pump1.suction.b / pump1.boss; pump1.suction.b / pump1.riser.a)
+  sweep at 136.000: 366 pairs reorder (header.s.tee1 / pump2.plinth; header.s.tee1 / pump2.base; header.s.tee1 / pump2.feet; header.s.tee1 / pump2.volute.foot)
+  sweep at 331.000: 340 pairs reorder (pump1.plinth / pump2.gauge.stub; pump1.plinth / pump2.gauge; pump1.plinth / pump3.gauge.stub; pump1.plinth / pump3.gauge)
+  sweep at 163.000: 313 pairs reorder (pump3.nozzle / support.plate.-1; pump3.nozzle / support.post.-1; pump3.volute / support.plate.-1; pump3.volute / support.post.-1)
+turn audit · 59.93 s
+turn audit failed: 3 problems (quick run, undersampled: the full run is the proof)
+pumps: 106 parts · data 89 KB · model: 2743 planar, 0 framed, 0 dynamic · build 0.6 s

@@ -1,0 +1,330 @@
+/*
+  ChemBond additions on top of the template styles.
+  Everything here reuses the template's tokens (--cnl-ink, --cnl-mute, --cnl-line,
+  --cnl-card, --cnl-accent, --cnl-serif) so new sections read as part of the same page.
+*/
+
+/* Warm orange status light on the authorised-dealer announcement. */
+.cnl-badge-dot {
+  background: var(--cnl-accent);
+  box-shadow:
+    0 0 0 3px color-mix(in oklab, var(--cnl-accent) 13%, transparent),
+    0 0 10px 2px color-mix(in oklab, var(--cnl-accent) 35%, transparent);
+}
+.cnl-badge-dot::after {
+  border-color: var(--cnl-accent);
+}
+
+/* The hero chip shows a fixed figure, so it shouldn't pulse like a live counter. */
+.cnl-live {
+  right: 42px;
+}
+.cnl-live::before {
+  animation: none;
+}
+
+/* Two description lines free two line-heights: split that space above and
+   below the copy to lower the title while keeping the image's position. */
+@media (min-width: 761px) {
+  .cnl-hero-copy { padding-block: 27.9px; }
+  .cnl-sub { max-width: 80ch; text-wrap: balance; }
+}
+
+/* Analysis panel: the drop zone is a button that runs the sample analysis. */
+.cnl-drop-btn {
+  width: 100%;
+  font: inherit;
+  font-size: 11.5px;
+}
+
+/* Industries reuse the testimonial layout without quotation marks. */
+.cnl-quote.is-plain::before {
+  content: none;
+}
+.cnl-quote.is-plain {
+  min-height: 3.7em;
+}
+
+/* Footer columns can hold plain text (address, contact person). */
+.cnl-foot-text {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--cnl-mute);
+}
+
+.cnl-sec-head.is-left {
+  text-align: left;
+  align-items: flex-start;
+}
+
+/* Services */
+.cnl-svc {
+  padding: 150px 24px 30px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+/* Projects */
+.cnl-work {
+  padding: 120px 24px 40px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* About */
+.cnl-about {
+  padding: 120px 24px 110px;
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 4.6fr) minmax(0, 7.4fr);
+  gap: 72px;
+  align-items: start;
+}
+.cnl-about-body > p {
+  max-width: 62ch;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--cnl-mute);
+}
+.cnl-about-body > p + p {
+  margin-top: 16px;
+}
+.cnl-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 40px;
+  border-top: 1px solid var(--cnl-line);
+}
+.cnl-pillars li {
+  padding: 22px 20px 4px 0;
+}
+.cnl-pillars li + li {
+  padding-left: 20px;
+  border-left: 1px solid var(--cnl-line);
+}
+.cnl-pillars b {
+  display: block;
+  font-family: var(--cnl-serif);
+  font-weight: 400;
+  font-size: 22px;
+  letter-spacing: -0.015em;
+}
+.cnl-pillars span {
+  display: block;
+  margin-top: 8px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--cnl-mute);
+}
+.cnl-about-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 440px;
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--cnl-line);
+}
+.cnl-contact-identity { min-width: 0; }
+.cnl-contact-eyebrow {
+  color: var(--cnl-mute);
+  font: 500 8px/1.5 var(--cnl-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.cnl-contact-identity h3 { margin-top: 5px; font: 400 23px/1.15 var(--cnl-serif); letter-spacing: -0.02em; }
+.cnl-contact-phone { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; color: var(--cnl-mute); font-size: 12px; }
+.cnl-contact-phone .cnl-svg { color: var(--cnl-accent); }
+.cnl-contact-email { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: none; min-height: 44px; padding: 0 13px; border: 1px solid var(--cnl-line); border-radius: 999px; font-size: 12px; }
+.cnl-contact-phone:hover, .cnl-contact-email:hover { color: var(--cnl-accent); }
+.cnl-contact-email:hover { border-color: var(--cnl-accent); }
+
+@media (max-width: 1023px) {
+  .cnl-about {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+@media (max-width: 640px) {
+  .cnl-live {
+    right: 28px;
+  }
+  .cnl-svc {
+    padding: 110px 16px 20px;
+  }
+  .cnl-work,
+  .cnl-about {
+    padding: 96px 20px 40px;
+  }
+  .cnl-pillars {
+    grid-template-columns: 1fr;
+  }
+  .cnl-pillars li,
+  .cnl-pillars li + li {
+    padding: 18px 0 4px;
+    border-left: 0;
+  }
+  .cnl-pillars li + li {
+    border-top: 1px solid var(--cnl-line);
+  }
+  .cnl-quote.is-plain {
+    padding-left: 0;
+  }
+}
+
+/* Template rules like ".cnl-person span" set display:block on every span,
+   which knocks the avatar's centring out. Restore it where we use avatars. */
+.cnl-person .cnl-ind-ico,
+.cnl-about-contact .cnl-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+}
+.cnl-person .cnl-ind-ico {
+  color: var(--cnl-accent);
+}
+.cnl-about-contact .cnl-avatar {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* "ChemBond" is longer than the template's wordmark; size it to fit the width. */
+.cnl-foot-word {
+  height: clamp(84px, 15.5vw, 230px);
+}
+.cnl-foot-word span {
+  font-size: clamp(100px, 19.5vw, 300px);
+}
+
+/* ---- CTA email pill: the focus ring goes round the whole pill, not the input ---- */
+.cnl-form input:focus-visible {
+  outline: none;
+}
+.cnl-form:focus-within {
+  outline: 2px solid var(--cnl-agent);
+  outline-offset: 3px;
+}
+
+/* ---- Quote dialog ---- */
+.cnl-dialog-box {
+  width: min(560px, 100%);
+  padding: 34px 34px 28px;
+  border-radius: 22px;
+}
+.cnl-dialog-box h2 {
+  font-size: 40px;
+  padding-right: 40px;
+}
+.cnl-dialog-close {
+  top: 18px;
+  right: 18px;
+}
+.cnl-fields {
+  gap: 18px 14px;
+  margin-top: 26px;
+}
+.cnl-field {
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--cnl-card-ink);
+}
+.cnl-field input,
+.cnl-field textarea {
+  height: 46px;
+  padding: 0 14px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px rgba(17, 18, 17, 0.12);
+  font-size: 14.5px;
+  color: var(--cnl-card-ink);
+  transition: box-shadow 0.2s;
+}
+.cnl-field input:hover,
+.cnl-field textarea:hover {
+  box-shadow: inset 0 0 0 1px rgba(17, 18, 17, 0.24);
+}
+.cnl-field input:focus,
+.cnl-field textarea:focus {
+  box-shadow:
+    inset 0 0 0 1px var(--cnl-agent),
+    0 0 0 4px color-mix(in oklab, var(--cnl-agent) 15%, transparent);
+}
+/* one ring only: the template's global outline doubled it */
+.cnl-field input:focus-visible,
+.cnl-field textarea:focus-visible {
+  outline: none;
+}
+.cnl-field textarea {
+  height: 112px;
+  padding: 12px 14px;
+  line-height: 1.55;
+}
+.cnl-field.is-bad input {
+  box-shadow:
+    inset 0 0 0 1px var(--cnl-accent),
+    0 0 0 4px color-mix(in oklab, var(--cnl-accent) 12%, transparent);
+}
+.cnl-field input::placeholder,
+.cnl-field textarea::placeholder {
+  color: #9a9d99;
+}
+/* Safari's contact / password autofill buttons inside the fields */
+.cnl-field input::-webkit-contacts-auto-fill-button,
+.cnl-field input::-webkit-credentials-auto-fill-button {
+  visibility: hidden;
+  display: none !important;
+  pointer-events: none;
+}
+/* area of interest: wrapping pill chips */
+.cnl-vol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  background: none;
+}
+.cnl-vol button {
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px rgba(17, 18, 17, 0.12);
+  color: var(--cnl-card-ink);
+  font-size: 13px;
+  font-weight: 500;
+}
+.cnl-vol button:hover {
+  box-shadow: inset 0 0 0 1px rgba(17, 18, 17, 0.3);
+}
+.cnl-vol button[aria-checked="true"] {
+  background: var(--cnl-ink);
+  color: #fff;
+  box-shadow: none;
+}
+.cnl-dialog-foot {
+  margin-top: 28px;
+  gap: 18px;
+}
+.cnl-dialog-foot small {
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.cnl-dialog-foot .cnl-pill {
+  flex: none;
+}
+@media (max-width: 640px) {
+  .cnl-dialog-box {
+    padding: 28px 20px 22px;
+  }
+  .cnl-dialog-box h2 {
+    font-size: 34px;
+  }
+}
+.cnl-dialog-foot small.is-error {
+  color: var(--cnl-accent);
+}

@@ -1,0 +1,38 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 1 tubes · 97 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.3 s
+audit passed
+separation: 0
+unseparated: skipped
+cycles: skipped
+forced: skipped
+swaps: skipped
+layers: skipped
+rigid: 0
+swept: skipped
+posed: skipped
+folds: 0
+self: 0
+crowding: 3
+  panel.cable end × pvc.filtrate.out (rod) at 0.00°: outlines 0.28 apart px
+  panel.cable end × frame.cross.x-36 (rod) at 165.00°: outlines overlap 0.29 px
+  panel.cable end × frame.base.y-18.l (rod) at 270.00°: outlines 0.28 apart px
+endon: 0
+coverage: skipped
+depth: skipped
+continuity: skipped
+order changes: 0 states with swaps · 0 order states · 90 posed states · 2096 planes (tightest margin 0.000) · depth oracle 6 states, 0 overlapping pairs
+turn audit · 0.37 s
+turn audit failed: 3 problems (10 lines skipped by only; quick run, undersampled: the full run is the proof)
+uf: 101 parts · data 91 KB · model: 2096 planar, 0 framed, 0 dynamic · build 0.4 s

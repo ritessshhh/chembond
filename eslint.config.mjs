@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendored anatomy kit and its generated runtime copy
+    "anatomy/**",
+    "src/components/chembond/anatomy/turn.js",
+    "src/components/chembond/anatomy/canvas-painter.js",
   ]),
 ]);
 

@@ -1,0 +1,46 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 1 tubes · 100 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.3 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 0
+forced: 0
+swaps: 0
+layers: skipped
+rigid: 0
+swept: skipped
+posed: skipped
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: skipped
+depth: skipped
+continuity: 0
+worst tone step 2 · worst birth 17.11 px² · worst dot α step 0.050 · worst faded α step 0.094 · merges 0 · outline motion over bound 0.000 px · halving 0 of 40
+order changes: 161 states with swaps · 660 order states · 90 posed states · 2212 planes (tightest margin 0.000) · depth oracle 10 states, 0 overlapping pairs
+  sweep at 129.000: 783 pairs reorder (frame.base.y18.r / pvc.filtrate.flange; frame.base.y18.r / panel.lower; frame.base.y18.r / panel.handle.lower; frame.base.y18.r / panel.handle.upper)
+  sweep at 128.000: 643 pairs reorder (frame.base.y18.r / frame.cross.x-36; frame.base.y18.r / frame.post.-36.18.lo; frame.base.y18.r / frame.sole.x-12; frame.base.y18.r / pvc.elbow.lb)
+  sweep at 308.000: 612 pairs reorder (frame.base.y-18.r / pvc.concentrate.out.b; frame.base.y-18.l / pvc.concentrate.out.b; frame.sole.x12 / pvc.concentrate.out.b; uf.b.cap.bottom / pvc.concentrate.out.b)
+  sweep at 11.000: 483 pairs reorder (feed.elbow.a / panel.rail; pvc.left.drop.lower / feed.elbow.a; frame.post.-36.-18.hi / frame.cross.x36; frame.post.-36.-18.hi / frame.post.36.-18.lo)
+  sweep at 262.000: 415 pairs reorder (feed.in.b / panel.gland; feed.in.b / panel.junction; feed.in.b / panel.cable:0; feed.in.b / panel.cable:1)
+  sweep at 341.000: 380 pairs reorder (frame.cross.x-36 / frame.sole.x-12; frame.cross.x-36 / frame.sole.x12; frame.cross.x-36 / uf.a.cap.bottom; frame.cross.x-36 / uf.a.port)
+  sweep at 164.000: 366 pairs reorder (frame.cross.x36 / valve.filtrate.lever; frame.sole.x12 / valve.filtrate.lever; pvc.concentrate.out.a / panel.junction; pvc.concentrate.out.a / panel.cable:7)
+  sweep at 219.000: 345 pairs reorder (frame.base.y-18.r / frame.base.y18.l; frame.base.y-18.r / frame.base.y18.r; frame.base.y-18.r / frame.cross.x-36; frame.base.y-18.r / frame.cross.x36)
+  sweep at 61.000: 326 pairs reorder (frame.base.y18.r / frame.topcross.x-36; frame.base.y18.r / frame.post.-36.-18.hi; frame.base.y18.r / frame.post.-36.18.hi; frame.base.y18.r / pvc.left.run)
+  sweep at 309.000: 311 pairs reorder (frame.base.y-18.l / frame.base.y-18.r; frame.base.y-18.l / pvc.concentrate.flange; frame.base.y-18.l / feed.flange; frame.base.y-18.r / pvc.concentrate.flange)
+turn audit · 27.17 s
+turn audit partial: no problems in what ran (5 lines skipped by only; quick run, undersampled: the full run is the proof)
+uf: 104 parts · data 94 KB · model: 2212 planar, 0 framed, 0 dynamic · build 0.4 s

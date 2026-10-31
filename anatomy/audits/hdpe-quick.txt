@@ -1,0 +1,82 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 0 tubes · 37 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.2 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 0
+forced: 0
+swaps: 0
+layers: 0
+rigid: 0
+swept: 0
+posed: 0
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: 0
+depth: 0
+continuity: 36
+  ground.spoil (spin) at 17.000: birth 33.209, area 43.996
+  ground.bank.l (spin) at 38.000: q 1.500, birth 245.285, area 245.285
+  ground.bank.r (spin) at 38.000: q 1.500, birth 245.286, area 245.286
+  ground.bank.l (spin) at 38.500: q 1.500, birth 245.286, area 245.286
+  ground.bank.r (spin) at 38.500: q 1.500, birth 245.285, area 245.285
+  ground.spoil (spin) at 59.500: q 0.250, birth 33.209, area 43.996
+  ground.bank.l (spin) at 128.000: q 1.500, birth 37.584, area 37.584
+  ground.bank.r (spin) at 128.000: q 1.500, birth 37.584, area 37.584
+  ef.coupler (spin) at 128.000: birth 21.473, area 21.473
+  ef.tee (spin) at 128.000: birth 21.473, area 21.473
+  hdpe.backing (spin) at 128.000: birth 35.300, area 35.300
+  hdpe.stub (spin) at 128.000: birth 23.733, area 23.733
+  ground.bank.l (spin) at 128.500: q 1.500, birth 37.584, area 37.584
+  ground.bank.r (spin) at 128.500: q 1.500, birth 37.584, area 37.584
+  ef.coupler (spin) at 128.500: birth 21.473, area 21.473
+  ef.tee (spin) at 128.500: birth 21.473, area 21.473
+  hdpe.backing (spin) at 128.500: birth 35.300, area 35.300
+  hdpe.stub (spin) at 128.500: birth 23.733, area 23.733
+  ground.spoil (spin) at 197.000: birth 33.209, area 43.996
+  ground.bank.l (spin) at 218.000: q 1.500, birth 245.286, area 245.286
+  ground.bank.r (spin) at 218.000: q 1.500, birth 245.285, area 245.285
+  ground.bank.l (spin) at 218.500: q 1.500, birth 245.285, area 245.285
+  ground.bank.r (spin) at 218.500: q 1.500, birth 245.286, area 245.286
+  ground.spoil (spin) at 239.500: q 0.250, birth 33.209, area 43.996
+  ground.bank.l (spin) at 308.000: q 1.500, birth 37.584, area 37.584
+  ground.bank.r (spin) at 308.000: q 1.500, birth 37.584, area 37.584
+  ef.coupler (spin) at 308.000: birth 21.473, area 21.473
+  ef.tee (spin) at 308.000: birth 21.473, area 21.473
+  hdpe.backing (spin) at 308.000: birth 35.300, area 35.300
+  hdpe.stub (spin) at 308.000: birth 23.733, area 23.733
+  ground.bank.l (spin) at 308.500: q 1.500, birth 37.584, area 37.584
+  ground.bank.r (spin) at 308.500: q 1.500, birth 37.584, area 37.584
+  ef.coupler (spin) at 308.500: birth 21.473, area 21.473
+  ef.tee (spin) at 308.500: birth 21.473, area 21.473
+  hdpe.backing (spin) at 308.500: birth 35.300, area 35.300
+  hdpe.stub (spin) at 308.500: birth 23.733, area 23.733
+worst tone step 2 · worst birth 245.29 px² · worst dot α step 0.050 · worst faded α step 0.094 · merges 0 · outline motion over bound 0.000 px · halving 0 of 40
+order changes: 51 states with swaps · 660 order states · 90 posed states · 330 planes (tightest margin 0.000) · depth oracle 10 states, 1139 overlapping pairs
+  sweep at 309.000: 123 pairs reorder (ground.bank.l / hdpe.backing; ground.bank.l / hdpe.stub; ground.bedding.36.6 / hdpe.backing; ground.bedding.36.6 / hdpe.stub)
+  sweep at 129.000: 73 pairs reorder (ground.bedding.9.6 / hdpe.main.a; ground.bedding.9.6 / ef.coupler; ground.bedding.36.6 / hdpe.main.a; ground.bedding.36.6 / hdpe.main.b)
+  sweep at 38.000: 72 pairs reorder (ground.bedding.-50 / marker.post; hdpe.main.a / marker.post; ef.coupler / marker.post; ef.coupler / ef.unit)
+  sweep at 128.000: 32 pairs reorder (hdpe.main.a / ef.coupler; hdpe.main.a / marker.plate; hdpe.main.b / ef.shroud.5; hdpe.main.b / ef.tee)
+  sweep at 49.000: 30 pairs reorder (hdpe.main.b / ef.shroud.5; hdpe.main.b / ef.pin.5; ground.bedding.36.6 / ef.shroud.5; ground.bedding.36.6 / ef.pin.5)
+  sweep at 51.000: 28 pairs reorder (ground.bedding.9.6 / ef.shroud.-5; ground.bedding.9.6 / ef.pin.-5; ground.bedding.9.6 / ef.indicator.-1.6; ground.bedding.9.6 / ef.indicator.1.6)
+  sweep at 105.000: 25 pairs reorder (ef.shroud.-5 / ef.tee; ef.shroud.-5 / ef.tee.spigot; ef.pin.-5 / ef.tee; ef.pin.-5 / ef.tee.spigot)
+  sweep at 288.000: 24 pairs reorder (hdpe.main.a / ef.shroud.-5; hdpe.main.a / ef.pin.-5; ef.shroud.-5 / ef.pin.5; ef.shroud.-5 / branch.riser)
+  sweep at 39.000: 23 pairs reorder (ground.bank.r / ground.bedding.-50; ground.bank.r / ground.bedding.9.6; ground.bank.r / ground.bedding.36.6; ground.bank.r / hdpe.main.a)
+  sweep at 133.000: 23 pairs reorder (ground.bedding.36.6 / marker.plate; hdpe.stub / marker.plate; hdpe.backing / marker.plate; hdpe.main.c / marker.plate)
+turn audit · 81.58 s
+turn audit failed: 36 problems (quick run, undersampled: the full run is the proof)
+hdpe: 32 parts · data 56 KB · model: 330 planar, 0 framed, 0 dynamic · build 0.3 s

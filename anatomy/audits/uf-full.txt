@@ -1,0 +1,140 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 1 tubes · 97 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.3 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 502
+  model: frame.mid.y-18.l, frame.top.y-18.l, frame.mid.y-18.r, frame.top.y-18.r, frame.mid.y18.l, frame.top.y18.l, frame.mid.y18.r, frame.top.y18.r in 502 states from sweep 129.000° to depth sweep 300.000°: split dosing.0.head on n = (0.895, -0.042, -0.444), d = -33.706 (the plane of the cycle edge with the largest margin, panel.lamp.0 × dosing.0.head)
+forced: 502
+  sweep 129.000°  model: 1 forced pick
+  sweep 129.300°  model: 1 forced pick
+  sweep 129.600°  model: 1 forced pick
+  sweep 129.900°  model: 1 forced pick
+  sweep 130.200°  model: 1 forced pick
+  sweep 130.500°  model: 1 forced pick
+  sweep 130.800°  model: 1 forced pick
+  sweep 131.100°  model: 1 forced pick
+  sweep 131.400°  model: 1 forced pick
+  sweep 131.700°  model: 1 forced pick
+  sweep 132.000°  model: 1 forced pick
+  sweep 132.300°  model: 2 forced picks
+  sweep 132.600°  model: 2 forced picks
+  sweep 132.900°  model: 2 forced picks
+  sweep 133.200°  model: 2 forced picks
+  sweep 133.500°  model: 2 forced picks
+  sweep 133.800°  model: 2 forced picks
+  sweep 134.100°  model: 2 forced picks
+  sweep 134.400°  model: 2 forced picks
+  sweep 134.700°  model: 2 forced picks
+  sweep 135.000°  model: 2 forced picks
+  sweep 135.300°  model: 2 forced picks
+  sweep 135.600°  model: 2 forced picks
+  sweep 135.900°  model: 2 forced picks
+  sweep 136.200°  model: 2 forced picks
+  sweep 136.500°  model: 2 forced picks
+  sweep 136.800°  model: 2 forced picks
+  sweep 137.100°  model: 2 forced picks
+  sweep 137.400°  model: 2 forced picks
+  sweep 137.700°  model: 2 forced picks
+  sweep 138.000°  model: 2 forced picks
+  sweep 138.300°  model: 2 forced picks
+  sweep 138.600°  model: 2 forced picks
+  sweep 138.900°  model: 2 forced picks
+  sweep 139.200°  model: 2 forced picks
+  sweep 139.500°  model: 2 forced picks
+  sweep 139.800°  model: 2 forced picks
+  sweep 140.100°  model: 2 forced picks
+  sweep 140.400°  model: 2 forced picks
+  sweep 140.700°  model: 2 forced picks
+swaps: 5
+  model: dosing.rail / frame.post.36.18.lo swap at sweep 153.912 while overlapping 23.72 px²
+  model: frame.post.36.18.hi / gauge.stub swap at sweep 153.912 while overlapping 42.35 px²
+  model: frame.post.36.18.hi / gauge.case swap at sweep 153.912 while overlapping 226.95 px²
+  model: frame.post.36.-18.lo / pvc.concentrate.out swap at sweep 307.048 while overlapping 89.57 px²
+  model: frame.post.36.-18.lo / dosing.rail swap at sweep 307.048 while overlapping 0.81 px²
+layers: 0
+rigid: 0
+swept: 0
+posed: 0
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: 0
+depth: 98
+  model at sweep 130.000°: frame.base.y-18.r is in front of frame.cross.x36 but drawn first (48.88 px²)
+  model at sweep 130.000°: frame.post.-36.-18.hi is in front of frame.mid.y18.l but drawn first (31.50 px²)
+  model at sweep 130.000°: uf.a.body.upper is in front of frame.mid.y18.l but drawn first (416.50 px²)
+  model at sweep 130.000°: uf.a.strap is in front of frame.mid.y18.l but drawn first (6.75 px²)
+  model at sweep 130.000°: valve.filtrate.body is in front of frame.mid.y18.l but drawn first (3.94 px²)
+  model at sweep 130.000°: pvc.left.drop.lower is in front of frame.mid.y18.l but drawn first (110.81 px²)
+  model at sweep 130.000°: frame.topcross.x-36 is in front of frame.top.y18.l but drawn first (47.63 px²)
+  model at sweep 130.000°: uf.b.body.upper is in front of frame.mid.y18.r but drawn first (416.56 px²)
+  model at sweep 130.000°: uf.b.strap is in front of frame.mid.y18.r but drawn first (6.25 px²)
+  model at sweep 130.000°: feed.in.b is in front of frame.post.36.18.lo but drawn first (72.44 px²)
+  model at sweep 130.000°: uf.a.cap.bottom is in front of feed.header but drawn first (90.56 px²)
+  model at sweep 130.000°: uf.a.body.lower is in front of feed.header but drawn first (157.38 px²)
+  model at sweep 130.000°: uf.a.band is in front of uf.a.strap but drawn first (36.81 px²)
+  model at sweep 130.000°: uf.a.port is in front of feed.header but drawn first (5.13 px²)
+  model at sweep 130.000°: uf.b.cap.bottom is in front of feed.in.a but drawn first (90.13 px²)
+  model at sweep 130.000°: uf.b.band is in front of uf.b.strap but drawn first (37.63 px²)
+  model at sweep 130.000°: uf.b.port is in front of feed.in.a but drawn first (5.69 px²)
+  model at sweep 130.000°: panel.box is in front of panel.rail but drawn first (53.19 px²)
+  model at sweep 130.000°: panel.lamp.0 is in front of panel.box but drawn first (3.94 px²)
+  model at sweep 130.000°: panel.lamp.1 is in front of panel.box but drawn first (2.69 px²)
+  model at sweep 130.000°: panel.lamp.2 is in front of panel.box but drawn first (1.25 px²)
+  model at sweep 140.000°: frame.base.y-18.l is in front of frame.base.y-18.r but drawn first (4.13 px²)
+  model at sweep 140.000°: frame.mid.y-18.l is in front of frame.mid.y-18.r but drawn first (4.13 px²)
+  model at sweep 140.000°: frame.base.y-18.r is in front of frame.cross.x36 but drawn first (54.25 px²)
+  model at sweep 140.000°: frame.mid.y18.l is in front of frame.mid.y18.r but drawn first (4.13 px²)
+  model at sweep 140.000°: frame.post.-36.-18.hi is in front of frame.mid.y18.l but drawn first (90.44 px²)
+  model at sweep 140.000°: frame.post.-36.18.hi is in front of frame.mid.y18.l but drawn first (6.19 px²)
+  model at sweep 140.000°: uf.a.strap is in front of frame.mid.y18.l but drawn first (6.25 px²)
+  model at sweep 140.000°: valve.filtrate.body is in front of frame.mid.y18.l but drawn first (9.88 px²)
+  model at sweep 140.000°: pvc.left.drop.lower is in front of frame.mid.y18.l but drawn first (111.56 px²)
+  model at sweep 140.000°: panel.rail is in front of frame.mid.y18.l but drawn first (23.56 px²)
+  model at sweep 140.000°: panel.box is in front of frame.mid.y18.l but drawn first (32.31 px²)
+  model at sweep 140.000°: frame.topcross.x-36 is in front of frame.top.y18.l but drawn first (54.13 px²)
+  model at sweep 140.000°: uf.a.body.upper is in front of frame.mid.y18.r but drawn first (1.81 px²)
+  model at sweep 140.000°: uf.b.body.upper is in front of frame.mid.y18.r but drawn first (419.56 px²)
+  model at sweep 140.000°: uf.b.strap is in front of frame.mid.y18.r but drawn first (6.38 px²)
+  model at sweep 140.000°: valve.feed.lever is in front of frame.post.36.18.lo but drawn first (7.13 px²)
+  model at sweep 140.000°: feed.in.b is in front of frame.post.36.18.lo but drawn first (74.50 px²)
+  model at sweep 140.000°: frame.post.36.18.lo is in front of dosing.rail but drawn first (5.75 px²)
+  model at sweep 140.000°: uf.a.cap.bottom is in front of feed.header but drawn first (118.63 px²)
+continuity: 8
+  frame.nameplate (spin) at 38.050: birth 0.436, motion 0.864, area 0.436
+  frame.nameplate (spin) at 105.550: birth 0.009, motion 17.315, area 0.167
+  panel.box (spin) at 128.000: q 0.250, birth 3.423, area 3.423
+  panel.box (spin) at 128.050: q 0.250, birth 3.423, area 3.423
+  frame.nameplate (spin) at 150.500: birth 0.009, motion 17.295, area 0.167
+  panel.box (spin) at 308.000: q 0.250, birth 3.423, area 3.423
+  panel.box (spin) at 308.050: q 0.250, birth 3.423, area 3.423
+  frame.nameplate (spin) at 330.500: birth 0.009, motion 17.315, area 0.167
+worst tone step 0.25 · worst birth 3.42 px² · worst dot α step 0.010 · worst faded α step 0.031 · merges 0 · outline motion over bound 17.315 px · halving 0 of 400
+order changes: 219 states with swaps · 3638 order states · 720 posed states · 2096 planes (tightest margin 0.000) · depth oracle 46 states, 15717 overlapping pairs
+  sweep at 128.100: 1015 pairs reorder (frame.base.y18.r / frame.cross.x-36; frame.base.y18.r / frame.post.-36.18.lo; frame.base.y18.r / frame.sole.x-12; frame.base.y18.r / pvc.elbow.lb)
+  sweep at 308.100: 868 pairs reorder (frame.base.y-18.l / frame.base.y-18.r; frame.base.y-18.l / pvc.concentrate.flange; frame.base.y-18.l / feed.flange; frame.base.y-18.r / pvc.concentrate.flange)
+  sweep at 10.800: 446 pairs reorder (feed.elbow.a / panel.rail; pvc.left.drop.lower / feed.elbow.a; frame.post.-36.-18.hi / frame.cross.x36; frame.post.-36.-18.hi / feed.elbow.a)
+  sweep at 218.100: 433 pairs reorder (pvc.concentrate.out / frame.cross.x36; pvc.concentrate.out / frame.sole.x12; frame.base.y-18.r / frame.base.y18.l; frame.base.y-18.r / frame.base.y18.r)
+  sweep at 261.600: 417 pairs reorder (feed.in.b / panel.gland; feed.in.b / panel.junction; feed.in.b / panel.cable:0; feed.in.b / panel.cable:1)
+  sweep at 60.600: 308 pairs reorder (frame.base.y18.r / frame.topcross.x-36; frame.base.y18.r / frame.post.-36.-18.hi; frame.base.y18.r / frame.post.-36.18.hi; frame.base.y18.r / pvc.left.run)
+  sweep at 263.100: 256 pairs reorder (uf.a.cap.bottom / uf.b.body.lower; uf.a.cap.bottom / pvc.tee.gauge; uf.a.cap.bottom / gauge.stub; uf.a.cap.bottom / pvc.right.drop.lower)
+  sweep at 340.800: 250 pairs reorder (frame.post.-36.-18.hi / frame.cross.x36; frame.post.-36.-18.hi / frame.post.36.-18.lo; frame.post.-36.-18.hi / pvc.concentrate.out; frame.mid.y-18.l / frame.cross.x36)
+  sweep at 225.600: 239 pairs reorder (valve.feed.body / dosing.rail; feed.in.a / dosing.rail; valve.feed.stem / dosing.rail; valve.feed.lever / dosing.rail)
+  sweep at 187.800: 212 pairs reorder (feed.flange / panel.cable:0; feed.flange / panel.cable:1; pvc.concentrate.flange / panel.cable:0; pvc.concentrate.flange / panel.cable:1)
+turn audit · 389.66 s
+turn audit failed: 1115 problems
+uf: 101 parts · data 91 KB · model: 2096 planar, 0 framed, 0 dynamic · build 0.5 s

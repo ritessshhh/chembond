@@ -1,0 +1,46 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 0 tubes · 95 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.4 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 0
+forced: 0
+swaps: 0
+layers: skipped
+rigid: 0
+swept: skipped
+posed: skipped
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: skipped
+depth: skipped
+continuity: 0
+worst tone step 2 · worst birth 12.29 px² · worst dot α step 0.050 · worst faded α step 0.094 · merges 0 · outline motion over bound 0.000 px · halving 0 of 40
+order changes: 158 states with swaps · 660 order states · 90 posed states · 2070 planes (tightest margin 0.000) · depth oracle 10 states, 0 overlapping pairs
+  sweep at 309.000: 1119 pairs reorder (frame.base.y-24.-63.8 / frame.base.y-24.-42; frame.base.y-24.-63.8 / frame.base.y-24.0; frame.base.y-24.-63.8 / frame.base.y-24.42; frame.base.y-24.-63.8 / frame.cross.x62)
+  sweep at 129.000: 763 pairs reorder (frame.base.y24.42 / gauge.f.case; frame.base.y24.0 / gauge.f.case; frame.base.y24.-42 / gauge.f.case; frame.base.y24.-63.8 / gauge.f.case)
+  sweep at 219.000: 715 pairs reorder (valve.concentrate.wheel / inlet.b; valve.concentrate.wheel / valve.inlet.body; valve.concentrate.wheel / valve.inlet.stem; valve.concentrate.wheel / valve.inlet.lever)
+  sweep at 128.000: 554 pairs reorder (valve.inlet.stem / dosing.stand; valve.inlet.lever / dosing.stand; frame.base.y24.42 / frame.cross.x-62; frame.base.y24.42 / frame.cross.x-42)
+  sweep at 308.000: 549 pairs reorder (frame.base.y-24.0 / vessel.front.high.cap.c; frame.base.y-24.-42 / vessel.front.high.cap.c; frame.base.y-24.-63.8 / vessel.front.high.cap.c; rack.post.42.-24 / vessel.front.high.cap.c)
+  sweep at 39.000: 487 pairs reorder (spin.platter / vessel.back.low.cap.f; spin.platter / vessel.back.low.port.f; spin.platter / vessel.back.high.cap.f; spin.platter / vessel.back.high.port.f)
+  sweep at 30.000: 432 pairs reorder (vessel.back.low.cap.c / flowmeter.body; vessel.back.low.cap.c / flowmeter.neck; vessel.back.low.cap.c / flowmeter.head; vessel.back.low.port.c / flowmeter.body)
+  sweep at 218.000: 408 pairs reorder (frame.base.y24.42 / frame.cross.x42; frame.base.y24.42 / frame.cross.x62; frame.base.y24.42 / valve.inlet.body; frame.base.y24.42 / valve.inlet.stem)
+  sweep at 225.000: 341 pairs reorder (inlet.elbow / dosing.tank; inlet.b / dosing.tank; valve.inlet.body / dosing.tank; inlet.c / dosing.tank)
+  sweep at 223.000: 326 pairs reorder (vessel.back.high.body / pump.foot; vessel.back.high.body / pump.barrel; vessel.back.high.body / cartridge.foot; vessel.back.high.body / cartridge.housing)
+turn audit · 76.76 s
+turn audit partial: no problems in what ran (5 lines skipped by only; quick run, undersampled: the full run is the proof)
+ro: 90 parts · data 77 KB · model: 2070 planar, 0 framed, 0 dynamic · build 0.4 s

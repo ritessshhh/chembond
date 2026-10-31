@@ -1,0 +1,34 @@
+Generator: built-in image_gen
+Requested: highest native resolution available, landscape 3:2
+Returned image dimensions: 1536 x 1024 pixels
+JPEG conversion: macOS sips, formatOptions 88
+
+hero
+====
+Use case: photorealistic-natural. Asset: premium industrial water treatment website hero background, a single photographic image, no UI.
+Create at the highest native resolution available, landscape exact 3:2 aspect ratio.
+Wide, high aerial photograph at golden hour over a real-looking industrial water treatment plant in North India. Circular concrete clarifier tanks and long parallel rectangular aeration basins appear small, entirely in the lower third of the frame, their water showing a delicate light sheen. Build geometrically sound circular tanks, consistent straight basin walls, realistic catwalks and railings with coherent perspective, clean industrial engineering. Layers of warm hazy low hills and open sky fill the upper two thirds, with soft peach-to-dusty-rose gradients fading gently into apricot and soft amber. The upper centre and centre are exceptionally calm and uncluttered, with large soft areas ready for later website UI overlays. No UI is actually shown.
+Photorealistic cinematic editorial photography, high clarity and sharp detail in the plant, natural warm sunlight, deep warm shadows, atmospheric haze for depth. Warm ember palette of peach, apricot, coral, dusty rose and soft amber. Restrained saturation, natural materials, premium photographic realism.
+No text of any kind, no lettering, no logos, no signage, no watermarks, no brand names, no recognizable faces, no people. No warped or fused structures, no excessive industrial clutter. One full-bleed photograph.
+
+canvas
+======
+Use case: photorealistic-natural. Asset: premium industrial water treatment website background named canvas; one photograph with no UI. Highest native resolution available, exact landscape 3:2 aspect ratio.
+Two large hyperbolic concrete cooling towers at sunrise, viewed from a distance across a calm grassy foreground with a few trees. The two towers occupy the left and centre-left of the frame so the centre-right area remains mostly calm sky and softly drifting white steam. Realistic elegant hyperboloid geometry, clearly separated towers, continuous symmetrical concrete shells, correct elliptical open rims, subtle concrete panel seams and believable structural supports. Soft white water-vapour plumes emerge naturally from both open tops, backlit by the low warm sun, merging gently into the sky. The sun sits low near the towers with restrained glow.
+Photorealistic cinematic premium editorial photography, high clarity and sharp natural detail on the concrete and grass, soft atmospheric depth and realistic sunrise light. Warm ember palette: peach, apricot, coral, dusty rose and soft amber, deep warm shadows. Hazy distant horizon. Calm uncluttered composition with large soft areas for website cards that will be added later. No cards or graphic overlays in this image.
+No text, no lettering, no logos, no signage, no watermarks, no brand names, no recognizable faces, no people. No dark pollution smoke, no added towers, no warped concrete structures or fused architecture, no fantasy or CGI appearance. Full-bleed photographic image.
+
+call
+====
+Use case: photorealistic-natural. Asset: premium industrial water treatment website background named call, a single full-bleed photograph with no UI. Exact landscape 3:2 aspect ratio, highest native resolution available.
+Looking down from an elevated, almost overhead viewpoint at crystal-clear turquoise treated water in a large open engineered reservoir or settling basin. The great majority of the image is fresh, transparent aqua water with gentle broad ripples and delicate bright sunlight caustics visible on the pale clean basin floor below. A simple clean concrete walkway edge runs along just one side, with physically straight coherent edges and realistic fine concrete texture. The basin extends beyond the image, communicating generous scale. No surrounding buildings or horizon visible.
+Photorealistic cinematic premium editorial photograph, extremely clear water, high clarity and sharp natural detail, natural sunlight. Restrained cooler aqua and turquoise tones with a subtle warm amber sunlight tint on the concrete and ripples, harmonious with a warm ember website palette. Smooth calm open water areas, uncluttered composition, soft tonal areas for website UI cards to be overlaid later. Caustics must look natural and subtly varied, not a loud repeating pattern. Clean, fresh, serene, credible water treatment infrastructure rather than a resort pool.
+No text, lettering, logos, signage, watermarks, brand names, recognizable faces or people. No swimming pool accessories, no litter, no algae, no cloudy water, no warped structures, no added graphic overlays. Real photographic detail and realistic water optics.
+
+cta
+===
+Use case: photorealistic-natural. Asset: premium industrial water treatment website call-to-action background named cta; one full-bleed photograph with no UI. Exact landscape 3:2 aspect ratio, highest native resolution available.
+An industrial water treatment plant at night, seen from a distance under a clear starry sky with a faint, subtly visible Milky Way. The plant buildings and still dark open water basins occupy only the lower third. Warm sodium amber lamps illuminate a few clean plant structures, coherent pipes and catwalks, reflecting softly in the still dark water. Low horizon. Realistic straight rectangular basin walls, believable consistent engineering and perspective. The upper two thirds are mostly open sky, deep indigo grading through violet into a soft dusty-rose and warm apricot glow near the horizon. Natural small stars and a faint Milky Way, subtle rather than a spectacular bright galaxy. Keep the upper centre and centre calm with generous negative space for website UI cards that will be added later; do not draw UI.
+Photorealistic cinematic high-end editorial night photography, sharp architectural details, realistic low-light exposure, balanced highlights, natural star sizes, atmospheric depth near the horizon. The warm amber plant lights and soft rose horizon connect this image to a warm ember palette, with deep warm shadows in the plant and deep indigo water. Calm, serene, uncluttered.
+No text, no lettering, no logos, no signage, no watermarks, no brand names, no recognizable faces, no people. No warped structures or fused architecture. No exaggerated neon colors, no oversized stars or planets, no artificial glowing galaxy, no fantasy or CGI look.
+

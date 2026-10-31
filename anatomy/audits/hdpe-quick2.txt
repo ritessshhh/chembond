@@ -1,0 +1,74 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 0 tubes · 32 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.1 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 0
+forced: 0
+swaps: 0
+layers: skipped
+rigid: 0
+swept: skipped
+posed: skipped
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: skipped
+depth: skipped
+continuity: 28
+  hdpe.main.a (spin) at 128.000: birth 24.803, area 41.171
+  hdpe.main.b (spin) at 128.000: birth 24.803, area 24.803
+  hdpe.main.c (spin) at 128.000: birth 24.803, area 24.803
+  ef.coupler (spin) at 128.000: birth 35.720, area 35.720
+  ef.tee (spin) at 128.000: birth 35.720, area 35.720
+  hdpe.backing (spin) at 128.000: birth 52.154, area 52.154
+  hdpe.stub (spin) at 128.000: birth 37.224, area 37.224
+  hdpe.main.a (spin) at 128.500: birth 24.803, area 41.687
+  hdpe.main.b (spin) at 128.500: birth 24.803, area 24.803
+  hdpe.main.c (spin) at 128.500: birth 24.803, area 24.803
+  ef.coupler (spin) at 128.500: birth 35.720, area 35.720
+  ef.tee (spin) at 128.500: birth 35.720, area 35.720
+  hdpe.backing (spin) at 128.500: birth 52.154, area 52.154
+  hdpe.stub (spin) at 128.500: birth 37.224, area 37.224
+  hdpe.main.a (spin) at 308.000: birth 24.803, area 41.172
+  hdpe.main.b (spin) at 308.000: birth 24.803, area 24.803
+  hdpe.main.c (spin) at 308.000: birth 24.803, area 24.803
+  ef.coupler (spin) at 308.000: birth 35.720, area 35.720
+  ef.tee (spin) at 308.000: birth 35.720, area 35.720
+  hdpe.backing (spin) at 308.000: birth 52.154, area 52.154
+  hdpe.stub (spin) at 308.000: birth 37.224, area 37.224
+  hdpe.main.a (spin) at 308.500: birth 24.803, area 41.687
+  hdpe.main.b (spin) at 308.500: birth 24.803, area 24.803
+  hdpe.main.c (spin) at 308.500: birth 24.803, area 24.803
+  ef.coupler (spin) at 308.500: birth 35.720, area 35.720
+  ef.tee (spin) at 308.500: birth 35.720, area 35.720
+  hdpe.backing (spin) at 308.500: birth 52.154, area 52.154
+  hdpe.stub (spin) at 308.500: birth 37.224, area 37.224
+worst tone step 2 · worst birth 52.15 px² · worst dot α step 0.050 · worst faded α step 0.094 · merges 0 · outline motion over bound 0.000 px · halving 0 of 40
+order changes: 25 states with swaps · 610 order states · 90 posed states · 238 planes (tightest margin 0.000) · depth oracle 10 states, 0 overlapping pairs
+  sweep at 129.000: 82 pairs reorder (skid.47 / hdpe.main.a; skid.47 / hdpe.main.b; skid.47 / ef.coupler; skid.47 / ef.shroud.-5.5)
+  sweep at 309.000: 61 pairs reorder (skid.47 / hdpe.backing; skid.47 / hdpe.stub; skid.-24 / hdpe.main.b; skid.-24 / hdpe.main.c)
+  sweep at 338.000: 18 pairs reorder (hdpe.main.b / ef.shroud.5.5; hdpe.main.b / ef.indicator.-1.8; skid.47 / ef.shroud.5.5; skid.47 / ef.indicator.-1.8)
+  sweep at 151.000: 17 pairs reorder (hdpe.stub / ef.unit; hdpe.stub / ef.unit.handle.-4.4; hdpe.backing / ef.unit; hdpe.backing / ef.unit.handle.-4.4)
+  sweep at 128.000: 14 pairs reorder (hdpe.main.a / ef.coupler; hdpe.main.b / ef.shroud.5.5; hdpe.main.b / ef.pin.5.5; hdpe.main.b / ef.tee)
+  sweep at 331.000: 14 pairs reorder (ef.indicator.-1.8 / ef.tee; ef.indicator.-1.8 / ef.tee.spigot; ef.indicator.-1.8 / hdpe.backing; ef.indicator.-1.8 / hdpe.stub)
+  sweep at 147.000: 11 pairs reorder (ef.tee.spigot / ef.unit.handle.4.4; ef.tee.spigot / ef.unit.grip; hdpe.main.b / ef.tee.spigot; ef.coupler / ef.tee.spigot)
+  sweep at 325.000: 10 pairs reorder (skid.-24 / skid.47; skid.-44 / skid.47; skid.47 / hdpe.main.a; skid.47 / hdpe.main.b)
+  sweep at 139.000: 9 pairs reorder (hdpe.stub / ef.unit.grip; hdpe.backing / ef.unit.grip; skid.47 / hdpe.backing; skid.47 / hdpe.stub)
+  sweep at 161.000: 9 pairs reorder (skid.-44 / skid.-24; skid.-44 / skid.47; skid.-44 / hdpe.main.b; skid.-44 / hdpe.main.c)
+turn audit · 28.18 s
+turn audit failed: 28 problems (5 lines skipped by only; quick run, undersampled: the full run is the proof)
+hdpe: 27 parts · data 30 KB · model: 238 planar, 0 framed, 0 dynamic · build 0.2 s

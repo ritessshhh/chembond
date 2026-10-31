@@ -1,0 +1,312 @@
+.cnl-services-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 4.5fr) minmax(0, 7.5fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.cnl-services-copy .cnl-h2 {
+  font-size: clamp(38px, 4.2vw, 52px);
+}
+
+.cnl-services-copy .cnl-sec-text {
+  max-width: 37ch;
+}
+
+.cnl-services-controls {
+  margin-top: 38px;
+  padding-top: 22px;
+  border-top: 1px solid var(--cnl-line);
+}
+
+.cnl-service-current {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  min-height: 44px;
+}
+
+.cnl-service-current > span {
+  flex-shrink: 0;
+  color: var(--cnl-accent);
+  font: 400 11px/1.5 var(--cnl-mono);
+}
+
+.cnl-service-current i {
+  color: var(--cnl-faint);
+  font-style: normal;
+}
+
+.cnl-service-current b {
+  font-size: 13px;
+  font-weight: 450;
+  line-height: 1.5;
+}
+
+.cnl-service-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.cnl-service-buttons button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--cnl-line);
+  border-radius: 50%;
+  background: var(--cnl-card);
+  transition: border-color 160ms, color 160ms;
+}
+
+.cnl-service-buttons button:hover {
+  color: var(--cnl-accent);
+  border-color: var(--cnl-accent);
+}
+
+.cnl-service-buttons .cnl-service-play {
+  background: transparent;
+}
+
+.cnl-services-hint {
+  margin-top: 18px;
+  font-size: 11px;
+  color: var(--cnl-faint);
+}
+
+.cnl-service-deck {
+  min-width: 0;
+  height: 700px;
+  overflow: clip;
+}
+
+.cnl-service-tile {
+  --cnl-service-paper: color-mix(in oklab, var(--cnl-card) 88%, var(--cnl-bg));
+  --cnl-service-rule: color-mix(in oklab, var(--cnl-accent) 13%, var(--cnl-line));
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+}
+
+.cnl-service-tile-intro {
+  padding: 32px 27px 24px;
+}
+
+.cnl-service-tile h3 {
+  max-width: 17ch;
+  font-family: var(--cnl-serif);
+  font-weight: 400;
+  font-size: clamp(28px, 7.4cqw, 36px);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.cnl-service-tile-intro > p {
+  margin-top: 15px;
+  max-width: 48ch;
+  font-size: clamp(13px, 3cqw, 14.5px);
+  line-height: 1.7;
+  color: var(--cnl-card-mute);
+}
+
+.cnl-service-scope {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  margin: 0 27px;
+  padding-bottom: 23px;
+}
+
+.cnl-service-scope-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--cnl-service-rule);
+  color: var(--cnl-card-mute);
+  font: 400 9px/1.5 var(--cnl-mono);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.cnl-service-scope-heading > span:last-child {
+  color: var(--cnl-accent);
+  font-size: 15px;
+  line-height: 1;
+}
+
+.cnl-service-scope ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  flex: 1;
+  margin-top: 14px;
+  border: 1px solid var(--cnl-service-rule);
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--cnl-accent) 2%, var(--cnl-service-paper));
+  overflow: hidden;
+}
+
+.cnl-service-scope li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 13px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.cnl-service-scope li:nth-child(even) {
+  border-left: 1px solid var(--cnl-service-rule);
+}
+
+.cnl-service-scope li:nth-child(n + 3) {
+  border-top: 1px solid var(--cnl-service-rule);
+}
+
+.cnl-service-point-num {
+  flex: none;
+  padding-top: 3px;
+  color: var(--cnl-accent);
+  font: 400 9px/1.5 var(--cnl-mono);
+}
+
+.cnl-service-tile-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 27px;
+  border-top: 1px solid var(--cnl-service-rule);
+  background: color-mix(in oklab, var(--cnl-card-soft) 48%, var(--cnl-service-paper));
+}
+
+.cnl-service-signature {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--cnl-card-ink);
+  font-size: 12px;
+  font-weight: 550;
+  letter-spacing: -0.025em;
+}
+
+.cnl-service-signature svg {
+  color: var(--cnl-accent);
+}
+
+.cnl-service-card-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cnl-service-card-progress i {
+  width: 4px;
+  height: 12px;
+  border-radius: 1px;
+  background: color-mix(in oklab, var(--cnl-card-mute) 18%, transparent);
+}
+
+.cnl-service-card-progress i.is-current {
+  height: 19px;
+  background: var(--cnl-accent);
+}
+
+@container (max-width: 360px) {
+  .cnl-service-tile-intro {
+    padding: 26px 19px 20px;
+  }
+  .cnl-service-tile h3 {
+    font-size: 28px;
+  }
+  .cnl-service-tile-intro > p {
+    margin-top: 13px;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .cnl-service-scope {
+    margin-inline: 19px;
+    padding-bottom: 18px;
+  }
+  .cnl-service-scope ul {
+    grid-template-columns: 1fr;
+    margin-top: 11px;
+  }
+  .cnl-service-scope li {
+    align-items: center;
+    gap: 10px;
+    padding: 10px 11px;
+    font-size: 12px;
+  }
+  .cnl-service-scope li:nth-child(even) {
+    border-left: 0;
+  }
+  .cnl-service-scope li + li {
+    border-top: 1px solid var(--cnl-service-rule);
+  }
+  .cnl-service-point-num {
+    padding-top: 0;
+  }
+  .cnl-service-tile-foot {
+    padding: 13px 19px;
+    gap: 10px;
+  }
+  .cnl-service-signature {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .cnl-service-card-progress {
+    gap: 3px;
+  }
+  .cnl-service-card-progress i {
+    width: 3px;
+  }
+}
+
+@media (max-width: 900px) {
+  .cnl-services-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .cnl-services-copy .cnl-sec-text {
+    max-width: 48ch;
+  }
+  .cnl-services-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .cnl-service-current {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .cnl-service-buttons {
+    flex-shrink: 0;
+    margin-top: 0;
+    gap: 6px;
+  }
+  .cnl-service-deck {
+    height: 720px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cnl-services-layout {
+    gap: 0;
+  }
+  .cnl-service-deck {
+    height: 730px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cnl-service-buttons button {
+    transition: none;
+  }
+}

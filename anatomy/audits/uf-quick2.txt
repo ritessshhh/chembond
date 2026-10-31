@@ -1,0 +1,99 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 0 tubes · 91 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.3 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 88
+  model: frame.mid.y-18.l, frame.top.y-18.l, frame.mid.y-18.r, frame.top.y-18.r, frame.mid.y18.l, frame.top.y18.l, frame.mid.y18.r, frame.top.y18.r in 88 states from sweep 129.000° to event sweep 133.001°: split dosing.0.knob on n = (0.983, -0.000, -0.185), d = -6.054 (the plane of the cycle edge with the largest margin, panel.box × dosing.0.knob)
+forced: 88
+  sweep 129.000°  model: 5 forced picks
+  sweep 130.000°  model: 5 forced picks
+  sweep 131.000°  model: 5 forced picks
+  sweep 132.000°  model: 5 forced picks
+  sweep 133.000°  model: 5 forced picks
+  sweep 134.000°  model: 5 forced picks
+  sweep 135.000°  model: 5 forced picks
+  sweep 136.000°  model: 5 forced picks
+  sweep 137.000°  model: 5 forced picks
+  sweep 138.000°  model: 4 forced picks
+  sweep 139.000°  model: 4 forced picks
+  sweep 140.000°  model: 4 forced picks
+  sweep 141.000°  model: 4 forced picks
+  sweep 142.000°  model: 4 forced picks
+  sweep 143.000°  model: 5 forced picks
+  sweep 144.000°  model: 5 forced picks
+  sweep 145.000°  model: 5 forced picks
+  sweep 146.000°  model: 6 forced picks
+  sweep 147.000°  model: 6 forced picks
+  sweep 148.000°  model: 6 forced picks
+  sweep 149.000°  model: 6 forced picks
+  sweep 150.000°  model: 5 forced picks
+  sweep 151.000°  model: 5 forced picks
+  sweep 152.000°  model: 6 forced picks
+  sweep 153.000°  model: 6 forced picks
+  sweep 283.000°  model: 1 forced pick
+  sweep 284.000°  model: 1 forced pick
+  sweep 285.000°  model: 1 forced pick
+  sweep 286.000°  model: 2 forced picks
+  sweep 287.000°  model: 2 forced picks
+  sweep 288.000°  model: 2 forced picks
+  sweep 289.000°  model: 2 forced picks
+  sweep 290.000°  model: 2 forced picks
+  sweep 291.000°  model: 2 forced picks
+  sweep 292.000°  model: 2 forced picks
+  sweep 293.000°  model: 2 forced picks
+  sweep 294.000°  model: 2 forced picks
+  sweep 295.000°  model: 2 forced picks
+  sweep 296.000°  model: 2 forced picks
+  sweep 297.000°  model: 2 forced picks
+swaps: 8
+  model: frame.post.-36.-18.hi / panel.rail swap at sweep 132.734 while overlapping 4.06 px²
+  model: panel.rail / panel.box swap at sweep 137.112 while overlapping 203.53 px²
+  model: frame.post.36.18.lo / dosing.rail swap at sweep 153.922 while overlapping 23.82 px²
+  model: feed.tee.b / feed.header swap at sweep 153.922 while overlapping 36.38 px²
+  model: frame.post.36.18.hi / gauge.stub swap at sweep 153.922 while overlapping 42.35 px²
+  model: frame.post.36.18.hi / gauge.case swap at sweep 153.922 while overlapping 226.99 px²
+  model: frame.mid.y18.l / frame.post.-36.18.hi swap at sweep 153.922 while overlapping 24.88 px²
+  model: frame.post.36.-18.lo / pvc.concentrate.out swap at sweep 307.048 while overlapping 89.57 px²
+layers: skipped
+rigid: 0
+swept: skipped
+posed: skipped
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: skipped
+depth: skipped
+continuity: 4
+  panel.box (spin) at 128.000: q 1.500, birth 34.228, area 34.228
+  panel.box (spin) at 128.500: q 1.500, birth 34.228, area 34.228
+  panel.box (spin) at 308.000: q 1.500, birth 34.228, area 34.228
+  panel.box (spin) at 308.500: q 1.500, birth 34.228, area 34.228
+worst tone step 2 · worst birth 34.23 px² · worst dot α step 0.050 · worst faded α step 0.094 · merges 0 · outline motion over bound 0.000 px · halving 0 of 40
+order changes: 151 states with swaps · 660 order states · 90 posed states · 1623 planes (tightest margin 0.000) · depth oracle 10 states, 0 overlapping pairs
+  sweep at 128.000: 601 pairs reorder (frame.base.y18.r / frame.cross.x-36; frame.base.y18.r / frame.post.-36.18.lo; frame.base.y18.r / frame.sole.x-12; frame.base.y18.r / pvc.elbow.lb)
+  sweep at 11.000: 459 pairs reorder (feed.elbow.a / panel.rail; pvc.left.drop.lower / feed.elbow.a; frame.post.-36.-18.hi / frame.cross.x36; frame.post.-36.-18.hi / frame.post.36.-18.lo)
+  sweep at 341.000: 325 pairs reorder (frame.cross.x-36 / frame.sole.x-12; frame.cross.x-36 / frame.sole.x12; frame.cross.x-36 / uf.a.cap.bottom; frame.cross.x-36 / uf.a.port)
+  sweep at 61.000: 296 pairs reorder (frame.base.y18.r / frame.topcross.x-36; frame.base.y18.r / frame.post.-36.-18.hi; frame.base.y18.r / frame.post.-36.18.hi; frame.base.y18.r / pvc.left.run)
+  sweep at 309.000: 262 pairs reorder (frame.base.y-18.l / frame.base.y-18.r; frame.base.y-18.l / pvc.concentrate.flange; frame.base.y-18.l / feed.flange; frame.base.y-18.r / pvc.concentrate.flange)
+  sweep at 219.000: 244 pairs reorder (frame.base.y-18.r / frame.base.y18.l; frame.base.y-18.r / frame.base.y18.r; frame.base.y-18.r / frame.cross.x-36; frame.base.y-18.r / frame.cross.x36)
+  sweep at 164.000: 217 pairs reorder (frame.cross.x36 / valve.filtrate.lever; frame.sole.x12 / valve.filtrate.lever; pvc.concentrate.out / panel.gland; frame.post.36.18.lo / frame.sole.x-12)
+  sweep at 308.000: 209 pairs reorder (pvc.filtrate.flange / pvc.filtrate.out; pvc.elbow.lb / pvc.filtrate.out; pvc.elbow.lb / pvc.filtrate.flange; feed.header / feed.in.a)
+  sweep at 258.000: 187 pairs reorder (frame.sole.x12 / feed.in.b; uf.b.cap.bottom / feed.in.b; frame.sole.x-12 / feed.in.b; uf.b.port / feed.in.b)
+  sweep at 24.000: 179 pairs reorder (frame.post.-36.18.hi / uf.a.body.lower; frame.post.-36.18.hi / uf.a.band; frame.mid.y-18.r / uf.a.body.lower; frame.mid.y-18.r / uf.a.band)
+turn audit · 31.13 s
+turn audit failed: 188 problems (5 lines skipped by only; quick run, undersampled: the full run is the proof)
+uf: 86 parts · data 81 KB · model: 1623 planar, 0 framed, 0 dynamic · build 0.4 s

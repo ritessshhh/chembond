@@ -1,0 +1,101 @@
+clearance: 0 problems
+clearance apart: 0 problems
+terminals: 0 ends not on a mount
+loose ends: 0
+screen folds: 0
+support: 0 unsupported solids · 0 hanging tubes · 0 sunk pairs
+depth order: 0 problems
+through in mid-flight: 0 pairs
+self-overlap: 0 chunks whose outline crosses itself on screen
+wobble: 0 smoothed profiles whose slope turns between its ends
+saddles off their host apart: 0
+stand-in shapes: 0 items whose recorded shape covers too little of what it draws
+crowding: 0 pairs where a bend or end touches another line on screen
+audit · 0 tubes · 89 solids · 5 items · 1 depth states · 4 overlaps · 4 order rules · 0.3 s
+audit passed
+separation: 0
+unseparated: 0
+cycles: 17
+  model: frame.base.y24, frame.cross.x-42, rack.post.-42.10, rack.top.x-42, manifold.f.1, pump.foot, pump.barrel, pump.head in 17 states from sweep 219.000° to depth sweep 219.000: split inlet.c on n = (0.893, 0.427, -0.140), d = -16.744 (the plane of the cycle edge with the largest margin, manifold.f.1 × inlet.c)
+forced: 17
+  sweep 219.000°  model: 4 forced picks
+  sweep 220.000°  model: 4 forced picks
+  sweep 221.000°  model: 4 forced picks
+  sweep 222.000°  model: 6 forced picks
+  sweep 223.000°  model: 7 forced picks
+  sweep 224.000°  model: 18 forced picks
+  sweep 225.000°  model: 15 forced picks
+  sweep 226.000°  model: 15 forced picks
+  sweep 227.000°  model: 13 forced picks
+  sweep 228.000°  model: 12 forced picks
+  sweep 229.000°  model: 12 forced picks
+  random sweep 227.694°  model: 22 forced picks
+  random sweep 220.793°  model: 14 forced picks
+  random sweep 219.440°  model: 2 forced picks
+  random sweep 219.141°  model: 2 forced picks
+  random sweep 225.748°  model: 23 forced picks
+  depth sweep 219.000  model: 2 forced picks
+swaps: 27
+  model: frame.base.y24 / inlet.b swap at sweep 218.291 while overlapping 145.11 px²
+  model: inlet.b / valve.inlet.body swap at sweep 219.162 while overlapping 3.03 px²
+  model: valve.inlet.body / valve.inlet.stem swap at sweep 219.162 while overlapping 12.42 px²
+  model: valve.inlet.body / valve.inlet.stem swap at sweep 221.471 while overlapping 12.56 px²
+  model: rack.bar.-42.44 / vessel.front.low.body swap at sweep 223.008 while overlapping 606.43 px²
+  model: rack.bar.42.44 / vessel.front.low.body swap at sweep 223.008 while overlapping 327.83 px²
+  model: frame.cross.x-42 / pump.foot swap at sweep 223.008 while overlapping 117.73 px²
+  model: vessel.front.low.body / vessel.front.low.cap.f swap at sweep 223.008 while overlapping 1247.75 px²
+  model: vessel.front.low.body / vessel.front.low.port.f swap at sweep 223.008 while overlapping 142.04 px²
+  model: vessel.front.low.body / manifold.f.bridge swap at sweep 223.008 while overlapping 0.53 px²
+  model: pump.foot / discharge.a swap at sweep 223.008 while overlapping 188.85 px²
+  model: pump.foot / flowmeter.body swap at sweep 223.008 while overlapping 468.41 px²
+  model: pump.foot / flowmeter.neck swap at sweep 223.008 while overlapping 66.23 px²
+  model: pump.foot / discharge.b swap at sweep 223.008 while overlapping 76.50 px²
+  model: rack.post.42.10 / vessel.front.high.body swap at sweep 224.453 while overlapping 9.25 px²
+  model: pump.foot / flowmeter.body swap at sweep 224.453 while overlapping 468.92 px²
+  model: pump.foot / flowmeter.neck swap at sweep 224.453 while overlapping 66.61 px²
+  model: pump.foot / discharge.b swap at sweep 224.453 while overlapping 75.92 px²
+  model: valve.inlet.body / inlet.c swap at sweep 225.134 while overlapping 18.57 px²
+  model: pump.foot / discharge.a swap at sweep 226.682 while overlapping 189.78 px²
+  model: inlet.c / inlet.flange swap at sweep 227.697 while overlapping 32.60 px²
+  model: frame.cross.x-42 / pump.foot swap at sweep 229.605 while overlapping 106.23 px²
+  model: frame.base.y24 / inlet.b swap at sweep 229.605 while overlapping 144.89 px²
+  model: vessel.front.low.body / vessel.front.low.cap.f swap at sweep 229.605 while overlapping 1226.93 px²
+  model: vessel.front.low.body / vessel.front.low.port.f swap at sweep 229.605 while overlapping 143.11 px²
+  model: rack.bar.-42.44 / vessel.front.low.body swap at sweep 229.605 while overlapping 527.42 px²
+  model: rack.bar.42.44 / vessel.front.low.body swap at sweep 229.605 while overlapping 327.16 px²
+layers: 0
+rigid: 0
+swept: 0
+posed: 0
+folds: 0
+self: 0
+crowding: 0
+endon: 0
+coverage: 0
+depth: 2
+  model at sweep 219.000: frame.cross.x-42 is in front of pump.foot but drawn first (90.50 px²)
+  model at sweep 219.000: discharge.elbow.b is in front of frame.cross.x-42 but drawn first (87.75 px²)
+continuity: 8
+  frame.base.y-24 (spin) at 38.000: q 1.500, birth 34.462, area 34.462
+  frame.base.y24 (spin) at 38.000: q 1.500, birth 34.462, area 34.462
+  frame.base.y-24 (spin) at 38.500: q 1.500, birth 34.462, area 34.462
+  frame.base.y24 (spin) at 38.500: q 1.500, birth 34.462, area 34.462
+  frame.base.y-24 (spin) at 218.000: q 1.500, birth 34.462, area 34.462
+  frame.base.y24 (spin) at 218.000: q 1.500, birth 34.462, area 34.462
+  frame.base.y-24 (spin) at 218.500: q 1.500, birth 34.462, area 34.462
+  frame.base.y24 (spin) at 218.500: q 1.500, birth 34.462, area 34.462
+worst tone step 2 · worst birth 34.46 px² · worst dot α step 0.050 · worst faded α step 0.094 · merges 0 · outline motion over bound 0.000 px · halving 0 of 40
+order changes: 154 states with swaps · 660 order states · 90 posed states · 1853 planes (tightest margin 0.000) · depth oracle 10 states, 3830 overlapping pairs
+  sweep at 219.000: 993 pairs reorder (valve.concentrate.wheel / valve.inlet.body; valve.concentrate.wheel / valve.inlet.stem; valve.concentrate.wheel / valve.inlet.lever; valve.concentrate.wheel / inlet.c)
+  sweep at 129.000: 737 pairs reorder (frame.base.y24 / gauge.f.case; frame.cross.x-62 / gauge.f.case; frame.cross.x-42 / vessel.front.low.port.f; frame.cross.x-42 / vessel.front.high.cap.f)
+  sweep at 309.000: 595 pairs reorder (frame.base.y-24 / vessel.back.low.port.c; frame.base.y-24 / vessel.back.high.cap.c; frame.base.y-24 / vessel.back.high.port.c; frame.base.y-24 / manifold.c.-15)
+  sweep at 31.000: 554 pairs reorder (frame.cross.x42 / vessel.front.low.cap.f; frame.cross.x42 / vessel.front.low.port.f; frame.cross.x42 / vessel.front.high.cap.f; frame.cross.x42 / vessel.front.high.port.f)
+  sweep at 218.000: 357 pairs reorder (valve.concentrate.wheel / pump.foot; valve.concentrate.wheel / pump.barrel; valve.concentrate.wheel / cartridge.foot; valve.concentrate.wheel / cartridge.housing)
+  sweep at 39.000: 346 pairs reorder (spin.platter / vessel.back.low.cap.f; spin.platter / vessel.back.low.port.f; spin.platter / vessel.back.high.cap.f; spin.platter / vessel.back.high.port.f)
+  sweep at 308.000: 300 pairs reorder (rack.post.42.-24 / vessel.front.high.cap.c; frame.cross.x42 / vessel.front.high.cap.c; rack.bar.42.26 / vessel.front.low.cap.c; rack.bar.42.26 / vessel.front.high.cap.c)
+  sweep at 128.000: 294 pairs reorder (frame.base.y24 / gauge.f.stub; frame.cross.x-62 / gauge.f.stub; manifold.f.1 / gauge.f.stub; gauge.f.stub / discharge.elbow.a)
+  sweep at 38.000: 276 pairs reorder (manifold.f.-15 / manifold.f.bridge; frame.cross.x62 / rack.post.42.-24; frame.cross.x62 / rack.bar.42.26; frame.cross.x-42 / rack.post.42.-24)
+  sweep at 234.000: 243 pairs reorder (vessel.front.high.body / manifold.f.-15; vessel.front.high.body / manifold.f.bridge; vessel.front.high.body / gauge.f.stub; vessel.front.high.body / gauge.f.case)
+turn audit · 86.80 s
+turn audit failed: 71 problems (quick run, undersampled: the full run is the proof)
+ro: 84 parts · data 73 KB · model: 1853 planar, 0 framed, 0 dynamic · build 0.5 s
