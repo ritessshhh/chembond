@@ -235,14 +235,14 @@ export function ChemBondLanding({ palette = "ember", scheme = "auto", height = "
     "--cnl-accent": colors.accent,
     "--cnl-agent": colors.agent,
   };
-  const phone = { label: COMPANY.phone, href: COMPANY.phoneHref };
+  const call = { label: "Press to call", href: COMPANY.phoneHref };
 
   return (
     <div ref={rootRef} className="cnl-root" data-scheme={scheme} style={themeStyles}>
       <Navigation
         brand={COMPANY.brand}
         nav={NAV}
-        login={phone}
+        login={call}
         action={{ label: HERO.primaryAction.label }}
         onAction={() => openDialog()}
         onNav={navigate}
@@ -254,6 +254,7 @@ export function ChemBondLanding({ palette = "ember", scheme = "auto", height = "
           title={HERO.title}
           subtitle={HERO.subtitle}
           primary={HERO.primaryAction}
+          call={call}
           onPrimary={() => openDialog()}
           image={IMAGES.hero}
           tones={colors.ridges}
@@ -285,7 +286,7 @@ export function ChemBondLanding({ palette = "ember", scheme = "auto", height = "
           data={CTA}
           image={IMAGES.cta}
           tones={colors.ridges}
-          phone={phone}
+          phone={call}
           onTalk={openDialog}
           reduced={reducedMotion}
         />

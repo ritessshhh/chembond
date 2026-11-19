@@ -84,7 +84,7 @@ export function Navigation({
         onClick={(g) => onNav("#top", g)}
         aria-label={brand + ", home"}
       >
-        {logo || <BrandMark />}
+        {logo || <BrandMark size={25} />}
         <span>{brand}</span>
       </a>
       <nav
@@ -108,17 +108,17 @@ export function Navigation({
         ))}
       </nav>
       <div className="cnl-nav-end">
-        {login ? (
-          <a className="cnl-signin" href={login.href || "#"}>
-            {login.label}
-          </a>
-        ) : null}
         <MagneticButton
           label={action.label}
           href={action.href}
           onClick={handleAction}
           reduced={reduced}
         />
+        {login ? (
+          <a className="cnl-signin" href={login.href || "#"}>
+            {login.label}
+          </a>
+        ) : null}
         <button
           ref={menuButtonRef}
           className="cnl-burger"
@@ -152,7 +152,7 @@ export function Navigation({
         >
           <div className="cnl-sheet-top">
             <span className="cnl-brand">
-              {logo || <BrandMark />}
+              {logo || <BrandMark size={25} />}
               <span>{brand}</span>
             </span>
             <button

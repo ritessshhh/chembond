@@ -196,21 +196,21 @@ export function Icon({ name, size = 16, stroke = 1.7 }) {
     </svg>
   );
 }
-// Geometry from the supplied /images/chembond-refined-bond.svg.
+// ChemBond's CB monogram (public/images/logo/chembond-mark.png, cut from the company logo).
+// `size` is its height in px; the monogram is 456 × 480.
 export function BrandMark({ size = 22 }) {
   return (
-    <svg
-      className="cnl-svg"
-      width={size}
-      height={size}
-      viewBox="0 0 32 32"
+    // eslint-disable-next-line @next/next/no-img-element -- static export, already sized
+    <img
+      className="cnl-svg cnl-brand-mark"
+      src="/images/logo/chembond-mark.png"
+      alt=""
       aria-hidden="true"
-      fill="none"
-    >
-      <path d="M11.8 13.4H19.8M11.8 18.6H19.8" stroke="currentColor" strokeWidth="2.4" />
-      <circle cx="8" cy="16" r="6" fill="currentColor" />
-      <circle cx="24" cy="16" r="4.8" stroke="currentColor" strokeWidth="2.4" />
-    </svg>
+      width={Math.round((size * 456) / 480)}
+      height={size}
+      decoding="async"
+      draggable={false}
+    />
   );
 }
 export function MountainRidges({ tones }) {

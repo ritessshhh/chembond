@@ -48,7 +48,7 @@
   .cnl-powered { font-size: 10px; }
   .cnl-powered b { font-size: 11px; }
   .cnl-scenes { width: calc(100% - 48px); bottom: 20px; border-radius: 12px; gap: 0; padding: 4px; }
-  .cnl-scene { flex: 1; min-width: 0; height: 44px; font-size: 10px; padding-inline: 4px; border-radius: 8px; }
+  .cnl-scene { display: flex; align-items: center; justify-content: center; text-align: center; flex: 1 1 0; min-width: 0; height: 44px; font-size: 10px; line-height: 1.2; padding: 0 4px; border-radius: 8px; }
   .cnl-live { top: 16px; right: 28px; font-size: 10px; }
   .cnl-logos { padding-block: 40px 8px; }
   .cnl-logos-label { font-size: 11px; line-height: 1.65; margin-bottom: 20px; }
@@ -95,8 +95,8 @@
   .cnl-services-hint { margin-top: 10px; }
   .cnl-service-deck { width: calc(100% + 32px); margin-inline: -16px; height: 630px; }
   .cnl-stats {
-    margin: 24px 16px 0;
-    padding: 32px 20px 24px;
+    margin: 48px 16px 0;
+    padding: 36px 20px 32px;
     border: 1px solid var(--cnl-line);
     border-radius: 16px;
     background: color-mix(in oklab, var(--cnl-soft) 45%, var(--cnl-bg));
@@ -108,8 +108,13 @@
   .cnl-stat b { font-size: 44px; }
   .cnl-stat span { font-size: 12px; }
   .cnl-stat small { font-size: 9px; }
-  .cnl-quotes { margin-top: 16px; padding: 48px 20px 44px; gap: 24px; }
-  .cnl-work { margin-inline: 20px; padding: 40px 0 24px; border-top: 1px solid var(--cnl-line); }
+  .cnl-quotes { margin: 64px 20px 0; padding: 40px 0 64px; gap: 32px; border-top: 1px solid var(--cnl-line); }
+  .cnl-work {
+    margin: 0;
+    padding: 48px 20px;
+    border-block: 1px solid var(--cnl-line);
+    background: color-mix(in oklab, var(--cnl-soft) 70%, var(--cnl-bg));
+  }
   .cnl-quote.is-plain { min-height: 0; font-size: 27px; line-height: 1.25; margin-top: 18px; }
   .cnl-cite { font-size: 11px; margin-top: 18px; }
   .cnl-people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -119,7 +124,7 @@
   .cnl-person .cnl-avatar { width: 28px; height: 28px; flex: none; }
   .cnl-person b { font-size: 12px; line-height: 1.4; }
   .cnl-person span { font-size: 10px; }
-  .cnl-about { padding: 64px 20px 40px; gap: 24px; }
+  .cnl-about { margin: 64px 20px 0; padding: 40px 0 56px; gap: 32px; border-top: 1px solid var(--cnl-line); }
   .cnl-about-body > p { font-size: 14px; line-height: 1.8; }
   .cnl-pillars { margin-top: 28px; }
   .cnl-pillars li, .cnl-pillars li + li { padding: 16px 0; }
@@ -141,12 +146,46 @@
   .cnl-foot-col:last-child { grid-column: 1 / -1; }
   .cnl-foot-col a { display: inline-flex; align-items: center; min-height: 36px; }
   .cnl-foot-col li + li { margin-top: 0; }
-  .cnl-foot-word { margin-top: 36px; container-type: inline-size; }
-  .cnl-foot-word span { font-size: 20cqw; white-space: nowrap; }
+  .cnl-foot-word { margin-top: 36px; }
   .cnl-foot-bottom { gap: 12px; font-size: 10px; padding-bottom: max(24px, env(safe-area-inset-bottom)); }
-  .cnl-dialog { padding: 12px; }
-  .cnl-dialog-foot { flex-direction: column; align-items: stretch; }
-  .cnl-dialog-foot .cnl-pill { min-height: 48px; }
+  .cnl-cta-action { width: 100%; max-width: 260px; }
+  .cnl-cta-action .cnl-pill { width: 100%; }
+  .cnl-dialog {
+    top: var(--cnl-dialog-top, 0px);
+    bottom: auto;
+    height: var(--cnl-dialog-height, 100dvh);
+    padding: max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom));
+    overscroll-behavior: none;
+  }
+  .cnl-dialog-box { height: min(760px, 100%); max-height: 100%; padding: 0; border-radius: 16px; overflow: hidden; }
+  .cnl-dialog-box.is-complete { height: auto; padding: 28px 20px; overflow-y: auto; }
+  .cnl-quote-form { height: 100%; display: flex; flex-direction: column; min-height: 0; }
+  .cnl-dialog-head { flex: none; padding: 20px 20px 16px; border-bottom: 1px solid var(--cnl-card-line); }
+  .cnl-dialog-head h2 { font-size: 30px; line-height: 1.1; padding-right: 44px; }
+  .cnl-dialog-head p { margin-top: 10px; font-size: 12px; line-height: 1.55; max-width: 36ch; }
+  .cnl-dialog-close { z-index: 2; top: 12px; right: 12px; width: 44px; height: 44px; border-radius: 50%; background: var(--cnl-card-soft); }
+  .cnl-dialog-content { min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior-y: contain; padding: 20px; scroll-padding-block: 16px; -webkit-overflow-scrolling: touch; }
+  .cnl-dialog-content .cnl-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; margin-top: 0; }
+  .cnl-dialog-content .cnl-field { gap: 6px; font-size: 11px; }
+  .cnl-field-email, .cnl-field-phone { grid-column: 1 / -1; }
+  .cnl-dialog-content .cnl-field input,
+  .cnl-dialog-content .cnl-field textarea,
+  .cnl-interest-select {
+    height: 44px; padding: 0 12px; border-radius: 8px; font-size: 16px;
+    background: var(--cnl-card-soft); color: var(--cnl-card-ink);
+    box-shadow: inset 0 0 0 1px var(--cnl-card-line);
+  }
+  .cnl-dialog-content .cnl-field input:focus,
+  .cnl-dialog-content .cnl-field textarea:focus,
+  .cnl-interest-select:focus { box-shadow: inset 0 0 0 1.5px var(--cnl-accent); outline: none; }
+  .cnl-dialog-content .cnl-field.is-bad input { box-shadow: inset 0 0 0 1.5px var(--cnl-accent); }
+  .cnl-dialog-content .cnl-field textarea { height: 84px; padding-block: 10px; line-height: 1.5; }
+  .cnl-dialog-content .cnl-vol { display: none; }
+  .cnl-interest-select { display: block; width: 100%; }
+  .cnl-dialog-content .cnl-captcha { margin-top: 20px; justify-content: center; }
+  .cnl-dialog-foot { flex: none; flex-direction: column; align-items: stretch; gap: 10px; margin-top: 0; padding: 14px 20px 16px; border-top: 1px solid var(--cnl-card-line); background: var(--cnl-card); }
+  .cnl-dialog-foot small { font-size: 10px; line-height: 1.5; text-align: center; }
+  .cnl-dialog-foot .cnl-pill { min-height: 48px; border-radius: 9px; box-shadow: none; }
 }
 
 @media (max-width: 360px) {

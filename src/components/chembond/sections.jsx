@@ -73,12 +73,16 @@ export function AboutSection({ data, company }) {
           <div className="cnl-contact-identity">
             <p className="cnl-contact-eyebrow">Your point of contact</p>
             <h3>{company.contactPerson}</h3>
-            <a className="cnl-contact-phone" href={company.phoneHref}>{company.phone}<Icon name="arrow" size={12} /></a>
           </div>
-          <a className="cnl-contact-email" href={"mailto:" + company.email}
-            aria-label={`Email ${company.contactPerson} at ${company.email}`} title={company.email}>
-            <Icon name="mail" size={15} /><span>Email</span>
-          </a>
+          <div className="cnl-contact-actions">
+            <a className="cnl-contact-email" href={"mailto:" + company.email}
+              aria-label={`Email ${company.contactPerson} at ${company.email}`} title={company.email}>
+              <Icon name="mail" size={15} /><span>Email</span>
+            </a>
+            <a className="cnl-contact-phone" href={company.phoneHref} aria-label={`Call ${company.contactPerson}`}>
+              <Icon name="phone" size={15} /><span>Call</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

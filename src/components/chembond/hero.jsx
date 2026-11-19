@@ -102,6 +102,7 @@ export function Hero({
   title,
   subtitle,
   primary,
+  call,
   onPrimary,
   image,
   tones,
@@ -151,6 +152,14 @@ export function Hero({
                 : (j.preventDefault(), onPrimary());
             }}
           />
+          {call && (
+            <MagneticButton
+              label={call.label}
+              href={call.href}
+              tone="light"
+              reduced={reduced}
+            />
+          )}
         </div>
       </div>
       <div className="cnl-hero-stage" data-hero-stage="">

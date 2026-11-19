@@ -126,16 +126,7 @@ export function Industries({ kicker, items }) {
 }
 
 export function ContactSection({ data, image, tones, phone, onTalk, reduced }) {
-  const [email, setEmail] = React.useState(""),
-    [status, setStatus] = React.useState("idle"),
-    submitEmail = (e) => {
-      if ((e.preventDefault(), !isValidEmail(email))) {
-        setStatus("error");
-        return;
-      }
-      (setStatus("idle"), onTalk(email.trim()));
-    },
-    titleLines = splitLines(data.title);
+  const titleLines = splitLines(data.title);
   return (
     <section className="cnl-cta" data-sec="talk">
       <Landscape className="cnl-cta-vista" src={image} tones={tones}>
@@ -155,45 +146,18 @@ export function ContactSection({ data, image, tones, phone, onTalk, reduced }) {
               {data.text}
             </p>
           ) : null}
-          <form
-            className={"cnl-form" + (status === "error" ? " is-error" : "")}
-            onSubmit={submitEmail}
-            noValidate
-            data-reveal=""
-          >
-            <label className="cnl-sr" htmlFor="cnl-cta-email">
-              {"Your email"}
-            </label>
-            <input
-              id="cnl-cta-email"
-              type="email"
-              autoComplete="email"
-              placeholder="you@company.com"
-              value={email}
-              aria-invalid={status === "error"}
-              aria-describedby="cnl-cta-msg"
-              onChange={(x) => {
-                (setEmail(x.target.value), status === "error" && setStatus("idle"));
-              }}
-            />
+          <div className="cnl-cta-action" data-reveal="">
             <MagneticButton
               label={data.action || "Get a quote"}
-              type="submit"
+              onClick={() => onTalk()}
               tone="light"
+              size="lg"
               reduced={reduced}
             />
-          </form>
-          <p className="cnl-form-msg" id="cnl-cta-msg" aria-live="polite">
-            {status === "error" ? (
-              "Enter an email like you@company.com."
-            ) : (
-              <React.Fragment>
-                {"Rather call? "}
-                <a href={phone.href} style={{ textDecoration: "underline", textUnderlineOffset: 3 }}>
-                  {phone.label}
-                </a>
-              </React.Fragment>
-            )}
+          </div>
+          <p className="cnl-form-msg cnl-call-option">
+            <span>Rather call?</span>
+            <a href={phone.href}><Icon name="phone" size={14} />{phone.label}</a>
           </p>
           {data.assurances && data.assurances.length ? (
             <ul className="cnl-assure">
@@ -217,7 +181,7 @@ export function Footer({ brand, legalName, dealers, logo, data, onNav }) {
       <div className="cnl-foot-top">
         <div className="cnl-foot-brand">
           <span className="cnl-brand">
-            {logo || <BrandMark />}
+            {logo || <BrandMark size={34} />}
             <span>{brand}</span>
           </span>
           {data.tagline ? <p>{data.tagline}</p> : null}
@@ -242,8 +206,11 @@ export function Footer({ brand, legalName, dealers, logo, data, onNav }) {
           </div>
         ))}
       </div>
-      <div className="cnl-foot-word" aria-hidden="true">
-        <span data-foot-word="">{brand}</span>
+      <div className="cnl-foot-word">
+        <span data-foot-word="">
+          {/* eslint-disable-next-line @next/next/no-img-element -- static export, already sized */}
+          <img src="/images/logo/chembond-wordmark.png" alt={legalName} width={2560} height={199} decoding="async" draggable={false} />
+        </span>
       </div>
       <div className="cnl-foot-bottom">
         <span>
@@ -281,6 +248,8 @@ export function ContactDialog({ company, interests, initialEmail, onClose }) {
     [captchaToken, setCaptchaToken] = React.useState(""),
     [captchaError, setCaptchaError] = React.useState(""),
     [captchaAttempt, setCaptchaAttempt] = React.useState(0),
+    [captchaSize, setCaptchaSize] = React.useState(null),
+    captchaSizeRef = React.useRef(null),
     [botcheck, setBotcheck] = React.useState(false),
     captchaRef = React.useRef(null),
     captchaRegionRef = React.useRef(null),
@@ -290,8 +259,46 @@ export function ContactDialog({ company, interests, initialEmail, onClose }) {
     previousFocusRef = React.useRef(null);
   React.useEffect(() => {
     previousFocusRef.current = document.activeElement;
-    dialogRef.current?.querySelector("input[name='name']")?.focus();
-    return () => previousFocusRef.current?.focus?.();
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const initialFocus = window.matchMedia("(max-width: 760px)").matches
+      ? "#cnl-dlg-t" : "input[name='name']";
+    dialogRef.current?.querySelector(initialFocus)?.focus({ preventScroll: true });
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      previousFocusRef.current?.focus?.({ preventScroll: true });
+    };
+  }, []);
+  React.useEffect(() => {
+    const region = captchaRegionRef.current;
+    if (!region) return;
+    const observer = new ResizeObserver(([entry]) => {
+      if (!entry.contentRect.width) return;
+      const size = entry.contentRect.width < 304 ? "compact" : "normal";
+      if (size === captchaSizeRef.current) return;
+      captchaSizeRef.current = size;
+      setCaptchaToken("");
+      setCaptchaSize(size);
+      captchaOpenRef.current = false;
+    });
+    observer.observe(region);
+    return () => observer.disconnect();
+  }, []);
+  React.useEffect(() => {
+    const overlay = dialogRef.current?.parentElement;
+    const viewport = window.visualViewport;
+    if (!overlay || !viewport) return;
+    const fitViewport = () => {
+      overlay.style.setProperty("--cnl-dialog-height", `${viewport.height}px`);
+      overlay.style.setProperty("--cnl-dialog-top", `${viewport.offsetTop}px`);
+    };
+    fitViewport();
+    viewport.addEventListener("resize", fitViewport);
+    viewport.addEventListener("scroll", fitViewport);
+    return () => {
+      viewport.removeEventListener("resize", fitViewport);
+      viewport.removeEventListener("scroll", fitViewport);
+    };
   }, []);
   const handleKeyDown = (v) => {
       if (captchaOpenRef.current) return;
@@ -300,7 +307,7 @@ export function ContactDialog({ company, interests, initialEmail, onClose }) {
         onClose();
       }
       if (v.key === "Tab" && dialogRef.current) {
-        const A = Array.from(dialogRef.current.querySelectorAll("button,input,textarea,a[href],iframe")).filter(
+        const A = Array.from(dialogRef.current.querySelectorAll("button,input,textarea,select,a[href],iframe")).filter(
           (z) => !z.disabled && z.tabIndex >= 0 && z.getClientRects().length > 0,
         );
         if (!A.length) return;
@@ -418,7 +425,7 @@ export function ContactDialog({ company, interests, initialEmail, onClose }) {
       onKeyDown={handleKeyDown}
     >
       <div
-        className="cnl-dialog-box"
+        className={"cnl-dialog-box" + (["sent", "mailed"].includes(status) ? " is-complete" : "")}
         ref={dialogRef}
         role="dialog"
         aria-modal="true"
@@ -441,9 +448,9 @@ export function ContactDialog({ company, interests, initialEmail, onClose }) {
                 {form.name.trim().split(" ")[0]}
                 {". One of our engineers will reply to "}
                 {form.email.trim()}
-                {". For anything urgent, call "}
+                {". For anything urgent, "}
                 <a href={company.phoneHref} style={{ textDecoration: "underline" }}>
-                  {company.phone}
+                  call us
                 </a>
                 {"."}
               </p>
@@ -451,9 +458,9 @@ export function ContactDialog({ company, interests, initialEmail, onClose }) {
               <p>
                 {"Your email app should now be open with the request addressed to "}
                 {company.email}
-                {". Press send there. If nothing opened, call "}
+                {". Press send there. If nothing opened, "}
                 <a href={company.phoneHref} style={{ textDecoration: "underline" }}>
-                  {company.phone}
+                  call us
                 </a>
                 {"."}
               </p>
@@ -463,132 +470,131 @@ export function ContactDialog({ company, interests, initialEmail, onClose }) {
             </div>
           </div>
         ) : (
-          <form onSubmit={submitContact} noValidate aria-busy={status === "busy"}>
-            <h2 id="cnl-dlg-t">{"Get a quote"}</h2>
-            <p
-              style={{
-                marginTop: 8,
-                fontSize: 13.5,
-                color: "var(--cnl-card-mute)",
-                lineHeight: 1.6,
-              }}
-            >
-              {"Tell us about your plant and the water problem you're seeing. One of our engineers will reply."}
-            </p>
-            {/* honeypot: hidden from people, filled by bots */}
-            <input
-              type="checkbox"
-              name="botcheck"
-              hidden
-              tabIndex={-1}
-              autoComplete="off"
-              aria-hidden="true"
-              checked={botcheck}
-              onChange={(e) => setBotcheck(e.target.checked)}
-            />
-            <div className="cnl-fields">
-              <label className={"cnl-field" + (submitted && errors.name ? " is-bad" : "")}>
-                {"Name"}
-                <input
-                  name="name"
-                  required
-                  value={form.name}
-                  onChange={changeField("name")}
-                  autoComplete="name"
-                  aria-invalid={submitted && errors.name}
-                />
-              </label>
-              <label className={"cnl-field" + (submitted && errors.company ? " is-bad" : "")}>
-                {"Company / plant"}
-                <input
-                  name="company"
-                  required
-                  value={form.company}
-                  onChange={changeField("company")}
-                  autoComplete="organization"
-                  aria-invalid={submitted && errors.company}
-                />
-              </label>
-              <label className={"cnl-field" + (submitted && errors.email ? " is-bad" : "")}>
-                {"Email"}
-                <input
-                  name="email"
-                  required
-                  type="email"
-                  aria-label="Email"
-                  aria-describedby={submitted && errors.email ? "cnl-contact-email-error" : undefined}
-                  value={form.email}
-                  onChange={changeField("email")}
-                  autoComplete="email"
-                  aria-invalid={submitted && errors.email}
-                />
-                {submitted && errors.email ? <em id="cnl-contact-email-error">{"Enter an address like you@company.com"}</em> : null}
-              </label>
-              <label className="cnl-field">
-                {"Phone"}
-                <input
-                  name="phone"
-                  type="tel"
-                  value={form.phone}
-                  onChange={changeField("phone")}
-                  autoComplete="tel"
-                  placeholder="Optional"
-                />
-              </label>
-              <div className="cnl-field is-wide">
-                <span id="cnl-vol-l">{"Area of interest"}</span>
-                <div className="cnl-vol" role="radiogroup" aria-labelledby="cnl-vol-l">
-                  {interests.map((v) => (
-                    <button
-                      key={v}
-                      type="button"
-                      role="radio"
-                      aria-checked={form.interest === v}
-                      onClick={() => setForm((A) => ({ ...A, interest: v }))}
-                    >
-                      {v}
-                    </button>
-                  ))}
-                </div>
-              </div>
-              <label className="cnl-field is-wide">
-                {"Your requirement"}
-                <textarea
-                  name="message"
-                  value={form.message}
-                  onChange={changeField("message")}
-                  placeholder="Plant type, water source, flow rates, the problem you're seeing…"
-                />
-              </label>
+          <form className="cnl-quote-form" onSubmit={submitContact} noValidate aria-busy={status === "busy"}>
+            <div className="cnl-dialog-head">
+              <h2 id="cnl-dlg-t" tabIndex={-1}>Get a quote</h2>
+              <p>Tell us what your plant needs. Our engineers will get back to you by email.</p>
             </div>
-            {WEB3FORMS_KEY && (
-              <div className="cnl-captcha" ref={captchaRegionRef} tabIndex={-1}
-                role="group" aria-label="Human verification" aria-describedby="cnl-captcha-error">
-                <HCaptcha
-                  key={captchaAttempt}
-                  ref={captchaRef}
-                  sitekey={HCAPTCHA_SITE_KEY}
-                  reCaptchaCompat={false}
-                  size="compact"
-                  theme="light"
-                  onVerify={(token) => { captchaOpenRef.current = false; setCaptchaToken(token); setCaptchaError(""); }}
-                  onExpire={() => { setCaptchaToken(""); setCaptchaError("Verification expired. Please complete it again."); }}
-                  onChalExpired={() => { captchaOpenRef.current = false; setCaptchaToken(""); setCaptchaError("The verification timed out. Please try again."); }}
-                  onError={() => { captchaOpenRef.current = false; setCaptchaToken(""); setCaptchaError("Verification couldn't load. Please retry or check your connection."); }}
-                  onOpen={() => { captchaOpenRef.current = true; }}
-                  onClose={() => { captchaOpenRef.current = false; }}
-                />
-                <div id="cnl-captcha-error" role="status">
-                  {captchaError && <p>{captchaError}</p>}
-                  {captchaError && <button type="button" onClick={() => {
-                    setCaptchaToken("");
-                    setCaptchaError("");
-                    captchaOpenRef.current = false;
-                    setCaptchaAttempt((attempt) => attempt + 1);
-                  }}>Retry verification</button>}
+            <div className="cnl-dialog-content">
+              {/* honeypot: hidden from people, filled by bots */}
+              <input
+                type="checkbox"
+                name="botcheck"
+                hidden
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                checked={botcheck}
+                onChange={(e) => setBotcheck(e.target.checked)}
+              />
+              <div className="cnl-fields">
+                <label className={"cnl-field" + (submitted && errors.name ? " is-bad" : "")}>
+                  {"Name"}
+                  <input
+                    name="name"
+                    required
+                    value={form.name}
+                    onChange={changeField("name")}
+                    autoComplete="name"
+                    aria-invalid={submitted && errors.name}
+                  />
+                </label>
+                <label className={"cnl-field" + (submitted && errors.company ? " is-bad" : "")}>
+                  {"Company / plant"}
+                  <input
+                    name="company"
+                    required
+                    value={form.company}
+                    onChange={changeField("company")}
+                    autoComplete="organization"
+                    aria-invalid={submitted && errors.company}
+                  />
+                </label>
+                <label className={"cnl-field cnl-field-email" + (submitted && errors.email ? " is-bad" : "")}>
+                  {"Email"}
+                  <input
+                    name="email"
+                    required
+                    type="email"
+                    aria-label="Email"
+                    aria-describedby={submitted && errors.email ? "cnl-contact-email-error" : undefined}
+                    value={form.email}
+                    onChange={changeField("email")}
+                    autoComplete="email"
+                    aria-invalid={submitted && errors.email}
+                  />
+                  {submitted && errors.email ? <em id="cnl-contact-email-error">{"Enter an address like you@company.com"}</em> : null}
+                </label>
+                <label className="cnl-field cnl-field-phone">
+                  {"Phone"}
+                  <input
+                    name="phone"
+                    type="tel"
+                    value={form.phone}
+                    onChange={changeField("phone")}
+                    autoComplete="tel"
+                    placeholder="Optional"
+                  />
+                </label>
+                <div className="cnl-field is-wide">
+                  <span id="cnl-vol-l">{"Area of interest"}</span>
+                  <select className="cnl-interest-select" aria-labelledby="cnl-vol-l"
+                    value={form.interest} onChange={changeField("interest")}>
+                    {interests.map((interest) => <option key={interest} value={interest}>{interest}</option>)}
+                  </select>
+                  <div className="cnl-vol" role="radiogroup" aria-labelledby="cnl-vol-l">
+                    {interests.map((v) => (
+                      <button
+                        key={v}
+                        type="button"
+                        role="radio"
+                        aria-checked={form.interest === v}
+                        onClick={() => setForm((A) => ({ ...A, interest: v }))}
+                      >
+                        {v}
+                      </button>
+                    ))}
+                  </div>
                 </div>
+                <label className="cnl-field is-wide">
+                  {"Your requirement"}
+                  <textarea
+                    name="message"
+                    value={form.message}
+                    onChange={changeField("message")}
+                    placeholder="Plant type, water source, flow rate and the issue…"
+                  />
+                </label>
               </div>
-            )}
+              {WEB3FORMS_KEY && (
+                <div className="cnl-captcha" ref={captchaRegionRef} tabIndex={-1}
+                  role="group" aria-label="Human verification" aria-describedby="cnl-captcha-error">
+                  {captchaSize && <HCaptcha
+                    key={`${captchaSize}-${captchaAttempt}`}
+                    ref={captchaRef}
+                    sitekey={HCAPTCHA_SITE_KEY}
+                    reCaptchaCompat={false}
+                    size={captchaSize}
+                    theme="light"
+                    onVerify={(token) => { captchaOpenRef.current = false; setCaptchaToken(token); setCaptchaError(""); }}
+                    onExpire={() => { setCaptchaToken(""); setCaptchaError("Verification expired. Please complete it again."); }}
+                    onChalExpired={() => { captchaOpenRef.current = false; setCaptchaToken(""); setCaptchaError("The verification timed out. Please try again."); }}
+                    onError={() => { captchaOpenRef.current = false; setCaptchaToken(""); setCaptchaError("Verification couldn't load. Please retry or check your connection."); }}
+                    onOpen={() => { captchaOpenRef.current = true; }}
+                    onClose={() => { captchaOpenRef.current = false; }}
+                  />}
+                  <div id="cnl-captcha-error" role="status">
+                    {captchaError && <p>{captchaError}</p>}
+                    {captchaError && <button type="button" onClick={() => {
+                      setCaptchaToken("");
+                      setCaptchaError("");
+                      captchaOpenRef.current = false;
+                      setCaptchaAttempt((attempt) => attempt + 1);
+                    }}>Retry verification</button>}
+                  </div>
+                </div>
+              )}
+            </div>
             <div className="cnl-dialog-foot">
               <small aria-live="polite" className={status === "failed" ? "is-error" : undefined}>
                 {status === "failed" ? (
@@ -600,7 +606,7 @@ export function ContactDialog({ company, interests, initialEmail, onClose }) {
                     {"."}
                   </React.Fragment>
                 ) : WEB3FORMS_KEY ? (
-                  "Goes straight to our engineers. We reply by email."
+                  "Sent directly to our engineers."
                 ) : (
                   "Opens your email app, addressed to " + company.email + "."
                 )}

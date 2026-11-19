@@ -404,7 +404,7 @@ export const FOOTER = {
     {
       title: "Contact",
       links: [
-        { label: "+91 98102 75955", href: "tel:+919810275955" },
+        { label: "Press to call", href: COMPANY.phoneHref },
         { label: "chembond@gmail.com", href: "mailto:chembond@gmail.com" },
         { label: "B-57, LGF Soami Nagar, New Delhi 110017" },
         { label: "Koyel A Mathur" },

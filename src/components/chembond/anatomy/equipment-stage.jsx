@@ -274,7 +274,8 @@ export const EquipmentStage = React.forwardRef(function EquipmentStage(
           event.currentTarget.setPointerCapture(event.pointerId);
           event.currentTarget.setAttribute("data-dragging", "true");
         }
-        s.offsets[drag.index] = drag.offset + dx * 0.55;
+        // Positive spin moves the model's front to the left in this projection.
+        s.offsets[drag.index] = drag.offset - dx * 0.55;
         paint(0);
       }}
       onPointerUp={finishDrag}
@@ -290,7 +291,7 @@ export const EquipmentStage = React.forwardRef(function EquipmentStage(
         const s = state.current;
         const index = Math.max(0, s.best);
         s.manual = true;
-        s.offsets[index] = event.key === "Home" ? 0 : (s.offsets[index] || 0) + (event.key === "ArrowRight" ? 1 : -1) * (event.shiftKey ? 45 : 15);
+        s.offsets[index] = event.key === "Home" ? 0 : (s.offsets[index] || 0) + (event.key === "ArrowRight" ? -1 : 1) * (event.shiftKey ? 45 : 15);
         paint(0);
       }}
     >
