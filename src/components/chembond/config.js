@@ -49,8 +49,8 @@ export const HERO = {
     label: "Authorised Aqua Tech & Wex dealer",
     href: "#about",
   },
-  title: `Every drop,
-put back to work.`,
+  title: `Every work,
+put back to drop.`,
   subtitle:
     "Water treatment chemicals and engineering for Indian industry: cooling towers, boilers, RO membranes and effluent, from pretreatment through to zero liquid discharge.",
   primaryAction: { label: "Get a quote" },

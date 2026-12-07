@@ -85,7 +85,6 @@ export function Navigation({
         aria-label={brand + ", home"}
       >
         {logo || <BrandMark size={25} />}
-        <span>{brand}</span>
       </a>
       <nav
         className="cnl-links"
