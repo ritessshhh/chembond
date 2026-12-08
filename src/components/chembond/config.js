@@ -30,7 +30,7 @@ export const COMPANY = {
 };
 
 export const IMAGES = {
-  hero: "/images/hero.jpg",
+  hero: "/images/hero-plant.jpg",
   canvas: "/images/canvas.jpg",
   call: "/images/call.jpg",
   cta: "/images/cta.jpg",
