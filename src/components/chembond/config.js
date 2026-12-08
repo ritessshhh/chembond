@@ -46,7 +46,7 @@ export const NAV = [
 
 export const HERO = {
   announcement: {
-    label: "Authorised Aqua Tech & Wex dealer",
+    label: "Authorised dealer for Aqua Tech & Wex Technologies Pvt. Ltd.",
     href: "#about",
   },
   title: `Every work,
