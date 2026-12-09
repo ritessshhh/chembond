@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "ChemBond Engineering Services | Industrial water treatment, New Delhi",
   description:
-    "Water treatment chemicals, engineering and plant O&M for Indian industry: cooling towers, boilers, RO membranes, effluent and zero liquid discharge. Authorised dealer for Aqua Tech (USA) and Wex Technologies (India).",
+    "Water treatment chemicals, engineering and plant O&M for Indian industry: cooling towers, boilers, RO membranes, effluent and zero liquid discharge. Authorised dealer for AquaTech (USA) and Wex Technologies (India).",
 };
 
 export const viewport: Viewport = {

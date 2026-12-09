@@ -26,11 +26,11 @@ export const COMPANY = {
   email: "chembond@gmail.com",
   address: "B-57, LGF Soami Nagar, New Delhi 110017",
   contactPerson: "Koyel A Mathur",
-  dealers: ["Aqua Tech (Company), USA", "Wex Technologies, India"],
+  dealers: ["AquaTech (Company), USA", "Wex Technologies, India"],
 };
 
 export const IMAGES = {
-  hero: "/images/hero-plant.jpg",
+  hero: "/images/hero-water-treatment.webp",
   canvas: "/images/canvas.jpg",
   call: "/images/call.jpg",
   cta: "/images/cta.jpg",
@@ -46,7 +46,7 @@ export const NAV = [
 
 export const HERO = {
   announcement: {
-    label: "Authorised dealer for Aqua Tech & Wex Technologies Pvt. Ltd.",
+    label: "Authorised dealer for AquaTech & Wex Technologies Pvt. Ltd.",
     href: "#about",
   },
   title: `Every work,
@@ -372,7 +372,7 @@ export const CTA = {
 So is its water.`,
   text: "Speak with one of our water treatment engineers about your specific challenge.",
   action: "Get a quote",
-  assurances: ["Authorised Aqua Tech dealer", "FDA-approved RO chemicals", "WTP, STP & ETP O&M"],
+  assurances: ["Authorised AquaTech dealer", "FDA-approved RO chemicals", "WTP, STP & ETP O&M"],
 };
 
 export const INTERESTS = ["Cooling", "Boiler", "Effluent", "RO", "ZLD", "Piping", "O&M", "Other"];
